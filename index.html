@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -12,6 +11,8 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <script src="javascript.js" defer></script>
+  <link rel="stylesheet" href="gallery.css?v=3">
+  <script src="gallery.js?v=3" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -34,10 +35,10 @@
   <main>
     <section class="hero section-shell" id="home">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="status-dot"></span> WELCOME TO MY PORTFOLIO</p>
+        <p class="eyebrow"><span class="status-dot"></span> AI • SOFTWARE • EXPERIMENTS</p>
         <h1>Ahmad Muntaja<br><span class="gradient-text">Zubair.</span></h1>
         <h2>AI Student <span class="muted">&amp;</span> Web Developer</h2>
-        <p class="hero-description">I build modern websites and explore Artificial Intelligence, programming, and emerging technologies. I enjoy turning ideas into useful digital experiences.</p>
+        <p class="hero-description">I build tools for searching documents, evaluating AI answers and making algorithms easier to understand. My work spans Python, C++ and the browser.</p>
         <p class="typing-line">Currently exploring <span id="typing" aria-live="polite">Artificial Intelligence</span><span class="typing-cursor">|</span></p>
         <div class="hero-actions">
           <a class="button button-primary" href="#projects">Explore Projects <span aria-hidden="true">↗</span></a>
@@ -72,10 +73,7 @@
       </div>
 
       <div class="about-layout">
-        <div class="about-copy">
-          <p class="lead">I am an Artificial Intelligence student passionate about programming, web development, machine learning, and building useful technology.</p>
-          <p>My goal is to keep improving my development skills, learn through hands-on practice, and create projects that solve meaningful problems.</p>
-        </div>
+        <div class="about-copy"><p class="lead">I’m studying Artificial Intelligence and exploring how people can check what a model tells them.</p><p>In DocuMind, I worked on linking answers to source passages. With Raabta, I explored when a Roman Urdu support message should go to a person for review. I also build smaller tools around student life, from finding clash-free timetables to scheduling flashcard reviews.</p></div>
 
         <div class="info-grid">
           <article class="info-card">
@@ -93,92 +91,1619 @@
           <article class="info-card">
             <span class="card-icon">↗</span>
             <h3>Current Focus</h3>
-            <p>Learning, coding &amp; building personal projects</p>
+            <p>Retrieval evaluation &amp; language tools</p>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="section-shell section-block" id="skills">
-      <div class="section-heading">
-        <p class="eyebrow">WHAT I'M LEARNING</p>
-        <h2>Skills &amp; <span class="gradient-text">Technologies</span></h2>
-        <p class="section-subtitle">A snapshot of the tools and skills I am currently developing.</p>
-      </div>
+    <section class="section-shell section-block" id="skills"><div class="section-heading"><p class="eyebrow">MY TOOLKIT</p><h2>Skills in <span class="gradient-text">practice</span></h2></div><div class="craft">
+<article><h3>Python &amp; AI</h3><p>Document retrieval, text classification and benchmark design with Python, FastAPI and Ollama.</p></article>
+<article><h3>Web development</h3><p>Responsive interfaces, Canvas plots and browser-based tools with HTML, CSS and JavaScript.</p></article>
+<article><h3>Programming &amp; systems</h3><p>C++ record management, algorithms, CPU scheduling and MIPS instruction decoding.</p></article></div></section>
 
-      <div class="skills-grid">
-        <article class="skill-card">
-          <div class="skill-info"><span>HTML</span><span>90%</span></div>
-          <div class="progress-bar"><span class="progress html-progress"></span></div>
-        </article>
-
-        <article class="skill-card">
-          <div class="skill-info"><span>CSS</span><span>85%</span></div>
-          <div class="progress-bar"><span class="progress css-progress"></span></div>
-        </article>
-
-        <article class="skill-card">
-          <div class="skill-info"><span>JavaScript</span><span>70%</span></div>
-          <div class="progress-bar"><span class="progress js-progress"></span></div>
-        </article>
-
-        <article class="skill-card">
-          <div class="skill-info"><span>C++</span><span>80%</span></div>
-          <div class="progress-bar"><span class="progress cpp-progress"></span></div>
-        </article>
-
-        <article class="skill-card">
-          <div class="skill-info"><span>Artificial Intelligence</span><span>85%</span></div>
-          <div class="progress-bar"><span class="progress ai-progress"></span></div>
-        </article>
-
-        <article class="skill-card">
-          <div class="skill-info"><span>Problem Solving</span><span>75%</span></div>
-          <div class="progress-bar"><span class="progress problem-progress"></span></div>
-        </article>
-      </div>
-
-      <p class="skills-note">Skill levels are self-assessments and represent my current learning progress.</p>
-    </section>
-
-    <section class="section-shell section-block" id="projects">
-      <div class="section-heading">
-        <p class="eyebrow">SELECTED WORK</p>
-        <h2>Featured <span class="gradient-text">Projects</span></h2>
-        <p class="section-subtitle">A few project ideas and builds from my learning journey.</p>
-      </div>
-
-      <div class="projects-grid">
-        <article class="project-card">
-          <div class="project-number">01</div>
-          <div class="project-icon">✧</div>
-          <h3>AI Assistant</h3>
-          <p>An intelligent assistant concept designed to answer questions and help users with different tasks.</p>
-          <div class="tech-list"><span>Python</span><span>AI</span></div>
-          <a class="text-link" href="https://github.com/ahmadmuntaja975-ops" target="_blank" rel="noopener noreferrer">Explore GitHub <span>↗</span></a>
-        </article>
-
-        <article class="project-card featured-project">
-          <div class="project-number">02</div>
-          <div class="project-icon">&lt;/&gt;</div>
-          <h3>Portfolio Website</h3>
-          <p>A responsive personal website showcasing my skills, learning journey, and projects.</p>
-          <div class="tech-list"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
-          <a class="text-link" href="https://github.com/ahmadmuntaja975-ops" target="_blank" rel="noopener noreferrer">Explore GitHub <span>↗</span></a>
-        </article>
-
-        <article class="project-card">
-          <div class="project-number">03</div>
-          <div class="project-icon">⌘</div>
-          <h3>C++ Management System</h3>
-          <p>A console-based management application developed using object-oriented programming concepts.</p>
-          <div class="tech-list"><span>C++</span><span>OOP</span></div>
-          <a class="text-link" href="https://github.com/ahmadmuntaja975-ops" target="_blank" rel="noopener noreferrer">Explore GitHub <span>↗</span></a>
-        </article>
-      </div>
-
-      <p class="skills-note">Project links currently lead to your GitHub profile. Replace them with individual repository links when those repositories are ready.</p>
-    </section>
+    <section class="section-shell section-block" id="projects"><div class="section-heading"><p class="eyebrow">SELECTED WORK</p><h2>Featured <span class="gradient-text">Projects</span></h2></div><div class="spotlights"><article class="spot"><svg viewBox="0 0 360 165" aria-hidden="true"><rect width="360" height="165" fill="#10142b"/><g fill="#62e6da"><circle cx="12" cy="12" r=".9" opacity=".23"/><circle cx="12" cy="28" r=".9" opacity=".23"/><circle cx="12" cy="44" r=".9" opacity=".23"/><circle cx="12" cy="60" r=".9" opacity=".23"/><circle cx="12" cy="76" r=".9" opacity=".23"/><circle cx="12" cy="92" r=".9" opacity=".23"/><circle cx="12" cy="108" r=".9" opacity=".23"/><circle cx="12" cy="124" r=".9" opacity=".23"/><circle cx="12" cy="140" r=".9" opacity=".23"/><circle cx="12" cy="156" r=".9" opacity=".23"/><circle cx="28" cy="12" r=".9" opacity=".23"/><circle cx="28" cy="28" r=".9" opacity=".23"/><circle cx="28" cy="44" r=".9" opacity=".23"/><circle cx="28" cy="60" r=".9" opacity=".23"/><circle cx="28" cy="76" r=".9" opacity=".23"/><circle cx="28" cy="92" r=".9" opacity=".23"/><circle cx="28" cy="108" r=".9" opacity=".23"/><circle cx="28" cy="124" r=".9" opacity=".23"/><circle cx="28" cy="140" r=".9" opacity=".23"/><circle cx="28" cy="156" r=".9" opacity=".23"/><circle cx="44" cy="12" r=".9" opacity=".23"/><circle cx="44" cy="28" r=".9" opacity=".23"/><circle cx="44" cy="44" r=".9" opacity=".23"/><circle cx="44" cy="60" r=".9" opacity=".23"/><circle cx="44" cy="76" r=".9" opacity=".23"/><circle cx="44" cy="92" r=".9" opacity=".23"/><circle cx="44" cy="108" r=".9" opacity=".23"/><circle cx="44" cy="124" r=".9" opacity=".23"/><circle cx="44" cy="140" r=".9" opacity=".23"/><circle cx="44" cy="156" r=".9" opacity=".23"/><circle cx="60" cy="12" r=".9" opacity=".23"/><circle cx="60" cy="28" r=".9" opacity=".23"/><circle cx="60" cy="44" r=".9" opacity=".23"/><circle cx="60" cy="60" r=".9" opacity=".23"/><circle cx="60" cy="76" r=".9" opacity=".23"/><circle cx="60" cy="92" r=".9" opacity=".23"/><circle cx="60" cy="108" r=".9" opacity=".23"/><circle cx="60" cy="124" r=".9" opacity=".23"/><circle cx="60" cy="140" r=".9" opacity=".23"/><circle cx="60" cy="156" r=".9" opacity=".23"/><circle cx="76" cy="12" r=".9" opacity=".23"/><circle cx="76" cy="28" r=".9" opacity=".23"/><circle cx="76" cy="44" r=".9" opacity=".23"/><circle cx="76" cy="60" r=".9" opacity=".23"/><circle cx="76" cy="76" r=".9" opacity=".23"/><circle cx="76" cy="92" r=".9" opacity=".23"/><circle cx="76" cy="108" r=".9" opacity=".23"/><circle cx="76" cy="124" r=".9" opacity=".23"/><circle cx="76" cy="140" r=".9" opacity=".23"/><circle cx="76" cy="156" r=".9" opacity=".23"/><circle cx="92" cy="12" r=".9" opacity=".23"/><circle cx="92" cy="28" r=".9" opacity=".23"/><circle cx="92" cy="44" r=".9" opacity=".23"/><circle cx="92" cy="60" r=".9" opacity=".23"/><circle cx="92" cy="76" r=".9" opacity=".23"/><circle cx="92" cy="92" r=".9" opacity=".23"/><circle cx="92" cy="108" r=".9" opacity=".23"/><circle cx="92" cy="124" r=".9" opacity=".23"/><circle cx="92" cy="140" r=".9" opacity=".23"/><circle cx="92" cy="156" r=".9" opacity=".23"/><circle cx="108" cy="12" r=".9" opacity=".23"/><circle cx="108" cy="28" r=".9" opacity=".23"/><circle cx="108" cy="44" r=".9" opacity=".23"/><circle cx="108" cy="60" r=".9" opacity=".23"/><circle cx="108" cy="76" r=".9" opacity=".23"/><circle cx="108" cy="92" r=".9" opacity=".23"/><circle cx="108" cy="108" r=".9" opacity=".23"/><circle cx="108" cy="124" r=".9" opacity=".23"/><circle cx="108" cy="140" r=".9" opacity=".23"/><circle cx="108" cy="156" r=".9" opacity=".23"/><circle cx="124" cy="12" r=".9" opacity=".23"/><circle cx="124" cy="28" r=".9" opacity=".23"/><circle cx="124" cy="44" r=".9" opacity=".23"/><circle cx="124" cy="60" r=".9" opacity=".23"/><circle cx="124" cy="76" r=".9" opacity=".23"/><circle cx="124" cy="92" r=".9" opacity=".23"/><circle cx="124" cy="108" r=".9" opacity=".23"/><circle cx="124" cy="124" r=".9" opacity=".23"/><circle cx="124" cy="140" r=".9" opacity=".23"/><circle cx="124" cy="156" r=".9" opacity=".23"/><circle cx="140" cy="12" r=".9" opacity=".23"/><circle cx="140" cy="28" r=".9" opacity=".23"/><circle cx="140" cy="44" r=".9" opacity=".23"/><circle cx="140" cy="60" r=".9" opacity=".23"/><circle cx="140" cy="76" r=".9" opacity=".23"/><circle cx="140" cy="92" r=".9" opacity=".23"/><circle cx="140" cy="108" r=".9" opacity=".23"/><circle cx="140" cy="124" r=".9" opacity=".23"/><circle cx="140" cy="140" r=".9" opacity=".23"/><circle cx="140" cy="156" r=".9" opacity=".23"/><circle cx="156" cy="12" r=".9" opacity=".23"/><circle cx="156" cy="28" r=".9" opacity=".23"/><circle cx="156" cy="44" r=".9" opacity=".23"/><circle cx="156" cy="60" r=".9" opacity=".23"/><circle cx="156" cy="76" r=".9" opacity=".23"/><circle cx="156" cy="92" r=".9" opacity=".23"/><circle cx="156" cy="108" r=".9" opacity=".23"/><circle cx="156" cy="124" r=".9" opacity=".23"/><circle cx="156" cy="140" r=".9" opacity=".23"/><circle cx="156" cy="156" r=".9" opacity=".23"/><circle cx="172" cy="12" r=".9" opacity=".23"/><circle cx="172" cy="28" r=".9" opacity=".23"/><circle cx="172" cy="44" r=".9" opacity=".23"/><circle cx="172" cy="60" r=".9" opacity=".23"/><circle cx="172" cy="76" r=".9" opacity=".23"/><circle cx="172" cy="92" r=".9" opacity=".23"/><circle cx="172" cy="108" r=".9" opacity=".23"/><circle cx="172" cy="124" r=".9" opacity=".23"/><circle cx="172" cy="140" r=".9" opacity=".23"/><circle cx="172" cy="156" r=".9" opacity=".23"/><circle cx="188" cy="12" r=".9" opacity=".23"/><circle cx="188" cy="28" r=".9" opacity=".23"/><circle cx="188" cy="44" r=".9" opacity=".23"/><circle cx="188" cy="60" r=".9" opacity=".23"/><circle cx="188" cy="76" r=".9" opacity=".23"/><circle cx="188" cy="92" r=".9" opacity=".23"/><circle cx="188" cy="108" r=".9" opacity=".23"/><circle cx="188" cy="124" r=".9" opacity=".23"/><circle cx="188" cy="140" r=".9" opacity=".23"/><circle cx="188" cy="156" r=".9" opacity=".23"/><circle cx="204" cy="12" r=".9" opacity=".23"/><circle cx="204" cy="28" r=".9" opacity=".23"/><circle cx="204" cy="44" r=".9" opacity=".23"/><circle cx="204" cy="60" r=".9" opacity=".23"/><circle cx="204" cy="76" r=".9" opacity=".23"/><circle cx="204" cy="92" r=".9" opacity=".23"/><circle cx="204" cy="108" r=".9" opacity=".23"/><circle cx="204" cy="124" r=".9" opacity=".23"/><circle cx="204" cy="140" r=".9" opacity=".23"/><circle cx="204" cy="156" r=".9" opacity=".23"/><circle cx="220" cy="12" r=".9" opacity=".23"/><circle cx="220" cy="28" r=".9" opacity=".23"/><circle cx="220" cy="44" r=".9" opacity=".23"/><circle cx="220" cy="60" r=".9" opacity=".23"/><circle cx="220" cy="76" r=".9" opacity=".23"/><circle cx="220" cy="92" r=".9" opacity=".23"/><circle cx="220" cy="108" r=".9" opacity=".23"/><circle cx="220" cy="124" r=".9" opacity=".23"/><circle cx="220" cy="140" r=".9" opacity=".23"/><circle cx="220" cy="156" r=".9" opacity=".23"/><circle cx="236" cy="12" r=".9" opacity=".23"/><circle cx="236" cy="28" r=".9" opacity=".23"/><circle cx="236" cy="44" r=".9" opacity=".23"/><circle cx="236" cy="60" r=".9" opacity=".23"/><circle cx="236" cy="76" r=".9" opacity=".23"/><circle cx="236" cy="92" r=".9" opacity=".23"/><circle cx="236" cy="108" r=".9" opacity=".23"/><circle cx="236" cy="124" r=".9" opacity=".23"/><circle cx="236" cy="140" r=".9" opacity=".23"/><circle cx="236" cy="156" r=".9" opacity=".23"/><circle cx="252" cy="12" r=".9" opacity=".23"/><circle cx="252" cy="28" r=".9" opacity=".23"/><circle cx="252" cy="44" r=".9" opacity=".23"/><circle cx="252" cy="60" r=".9" opacity=".23"/><circle cx="252" cy="76" r=".9" opacity=".23"/><circle cx="252" cy="92" r=".9" opacity=".23"/><circle cx="252" cy="108" r=".9" opacity=".23"/><circle cx="252" cy="124" r=".9" opacity=".23"/><circle cx="252" cy="140" r=".9" opacity=".23"/><circle cx="252" cy="156" r=".9" opacity=".23"/><circle cx="268" cy="12" r=".9" opacity=".23"/><circle cx="268" cy="28" r=".9" opacity=".23"/><circle cx="268" cy="44" r=".9" opacity=".23"/><circle cx="268" cy="60" r=".9" opacity=".23"/><circle cx="268" cy="76" r=".9" opacity=".23"/><circle cx="268" cy="92" r=".9" opacity=".23"/><circle cx="268" cy="108" r=".9" opacity=".23"/><circle cx="268" cy="124" r=".9" opacity=".23"/><circle cx="268" cy="140" r=".9" opacity=".23"/><circle cx="268" cy="156" r=".9" opacity=".23"/><circle cx="284" cy="12" r=".9" opacity=".23"/><circle cx="284" cy="28" r=".9" opacity=".23"/><circle cx="284" cy="44" r=".9" opacity=".23"/><circle cx="284" cy="60" r=".9" opacity=".23"/><circle cx="284" cy="76" r=".9" opacity=".23"/><circle cx="284" cy="92" r=".9" opacity=".23"/><circle cx="284" cy="108" r=".9" opacity=".23"/><circle cx="284" cy="124" r=".9" opacity=".23"/><circle cx="284" cy="140" r=".9" opacity=".23"/><circle cx="284" cy="156" r=".9" opacity=".23"/><circle cx="300" cy="12" r=".9" opacity=".23"/><circle cx="300" cy="28" r=".9" opacity=".23"/><circle cx="300" cy="44" r=".9" opacity=".23"/><circle cx="300" cy="60" r=".9" opacity=".23"/><circle cx="300" cy="76" r=".9" opacity=".23"/><circle cx="300" cy="92" r=".9" opacity=".23"/><circle cx="300" cy="108" r=".9" opacity=".23"/><circle cx="300" cy="124" r=".9" opacity=".23"/><circle cx="300" cy="140" r=".9" opacity=".23"/><circle cx="300" cy="156" r=".9" opacity=".23"/><circle cx="316" cy="12" r=".9" opacity=".23"/><circle cx="316" cy="28" r=".9" opacity=".23"/><circle cx="316" cy="44" r=".9" opacity=".23"/><circle cx="316" cy="60" r=".9" opacity=".23"/><circle cx="316" cy="76" r=".9" opacity=".23"/><circle cx="316" cy="92" r=".9" opacity=".23"/><circle cx="316" cy="108" r=".9" opacity=".23"/><circle cx="316" cy="124" r=".9" opacity=".23"/><circle cx="316" cy="140" r=".9" opacity=".23"/><circle cx="316" cy="156" r=".9" opacity=".23"/><circle cx="332" cy="12" r=".9" opacity=".23"/><circle cx="332" cy="28" r=".9" opacity=".23"/><circle cx="332" cy="44" r=".9" opacity=".23"/><circle cx="332" cy="60" r=".9" opacity=".23"/><circle cx="332" cy="76" r=".9" opacity=".23"/><circle cx="332" cy="92" r=".9" opacity=".23"/><circle cx="332" cy="108" r=".9" opacity=".23"/><circle cx="332" cy="124" r=".9" opacity=".23"/><circle cx="332" cy="140" r=".9" opacity=".23"/><circle cx="332" cy="156" r=".9" opacity=".23"/><circle cx="348" cy="12" r=".9" opacity=".23"/><circle cx="348" cy="28" r=".9" opacity=".23"/><circle cx="348" cy="44" r=".9" opacity=".23"/><circle cx="348" cy="60" r=".9" opacity=".23"/><circle cx="348" cy="76" r=".9" opacity=".23"/><circle cx="348" cy="92" r=".9" opacity=".23"/><circle cx="348" cy="108" r=".9" opacity=".23"/><circle cx="348" cy="124" r=".9" opacity=".23"/><circle cx="348" cy="140" r=".9" opacity=".23"/><circle cx="348" cy="156" r=".9" opacity=".23"/><path d="M94 29 Q180 29 213 117" stroke="#62e6da" stroke-width="1.6" fill="none" opacity=".65"/><rect x="46" y="22" width="48" height="14" rx="7"/><path d="M94 55 Q180 55 213 48" stroke="#62e6da" stroke-width="1.6" fill="none" opacity=".65"/><rect x="46" y="48" width="48" height="14" rx="7"/><path d="M94 81 Q180 81 213 117" stroke="#62e6da" stroke-width="1.6" fill="none" opacity=".65"/><rect x="46" y="74" width="48" height="14" rx="7"/><path d="M94 107 Q180 107 213 48" stroke="#62e6da" stroke-width="1.6" fill="none" opacity=".65"/><rect x="46" y="100" width="48" height="14" rx="7"/><path d="M94 133 Q180 133 213 117" stroke="#62e6da" stroke-width="1.6" fill="none" opacity=".65"/><rect x="46" y="126" width="48" height="14" rx="7"/><rect x="210" y="31" width="98" height="34" rx="9" fill="#173944" stroke="#62e6da"/><text x="259" y="52" font-size="12" font-family="monospace" text-anchor="middle">ROUTE</text><rect x="210" y="100" width="98" height="34" rx="9" fill="#173944" stroke="#62e6da"/><text x="259" y="121" font-size="12" font-family="monospace" text-anchor="middle">REVIEW</text></g></svg><small>Language · Classification</small><h3>Raabta</h3><p>Route Roman Urdu support messages by confidence. On 84 held-out texts, 38 were routed automatically, 33 of those correctly. The other 46 went to human review.</p><div class="routes"><a href="https://ahmadmuntaja975-ops.github.io/Raabta/" target="_blank" rel="noopener noreferrer">Open site ↗</a><a href="https://github.com/ahmadmuntaja975-ops/Raabta" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article><article class="spot"><svg viewBox="0 0 360 165" aria-hidden="true"><rect width="360" height="165" fill="#10142b"/><g fill="#bb9aff"><circle cx="12" cy="12" r=".9" opacity=".23"/><circle cx="12" cy="28" r=".9" opacity=".23"/><circle cx="12" cy="44" r=".9" opacity=".23"/><circle cx="12" cy="60" r=".9" opacity=".23"/><circle cx="12" cy="76" r=".9" opacity=".23"/><circle cx="12" cy="92" r=".9" opacity=".23"/><circle cx="12" cy="108" r=".9" opacity=".23"/><circle cx="12" cy="124" r=".9" opacity=".23"/><circle cx="12" cy="140" r=".9" opacity=".23"/><circle cx="12" cy="156" r=".9" opacity=".23"/><circle cx="28" cy="12" r=".9" opacity=".23"/><circle cx="28" cy="28" r=".9" opacity=".23"/><circle cx="28" cy="44" r=".9" opacity=".23"/><circle cx="28" cy="60" r=".9" opacity=".23"/><circle cx="28" cy="76" r=".9" opacity=".23"/><circle cx="28" cy="92" r=".9" opacity=".23"/><circle cx="28" cy="108" r=".9" opacity=".23"/><circle cx="28" cy="124" r=".9" opacity=".23"/><circle cx="28" cy="140" r=".9" opacity=".23"/><circle cx="28" cy="156" r=".9" opacity=".23"/><circle cx="44" cy="12" r=".9" opacity=".23"/><circle cx="44" cy="28" r=".9" opacity=".23"/><circle cx="44" cy="44" r=".9" opacity=".23"/><circle cx="44" cy="60" r=".9" opacity=".23"/><circle cx="44" cy="76" r=".9" opacity=".23"/><circle cx="44" cy="92" r=".9" opacity=".23"/><circle cx="44" cy="108" r=".9" opacity=".23"/><circle cx="44" cy="124" r=".9" opacity=".23"/><circle cx="44" cy="140" r=".9" opacity=".23"/><circle cx="44" cy="156" r=".9" opacity=".23"/><circle cx="60" cy="12" r=".9" opacity=".23"/><circle cx="60" cy="28" r=".9" opacity=".23"/><circle cx="60" cy="44" r=".9" opacity=".23"/><circle cx="60" cy="60" r=".9" opacity=".23"/><circle cx="60" cy="76" r=".9" opacity=".23"/><circle cx="60" cy="92" r=".9" opacity=".23"/><circle cx="60" cy="108" r=".9" opacity=".23"/><circle cx="60" cy="124" r=".9" opacity=".23"/><circle cx="60" cy="140" r=".9" opacity=".23"/><circle cx="60" cy="156" r=".9" opacity=".23"/><circle cx="76" cy="12" r=".9" opacity=".23"/><circle cx="76" cy="28" r=".9" opacity=".23"/><circle cx="76" cy="44" r=".9" opacity=".23"/><circle cx="76" cy="60" r=".9" opacity=".23"/><circle cx="76" cy="76" r=".9" opacity=".23"/><circle cx="76" cy="92" r=".9" opacity=".23"/><circle cx="76" cy="108" r=".9" opacity=".23"/><circle cx="76" cy="124" r=".9" opacity=".23"/><circle cx="76" cy="140" r=".9" opacity=".23"/><circle cx="76" cy="156" r=".9" opacity=".23"/><circle cx="92" cy="12" r=".9" opacity=".23"/><circle cx="92" cy="28" r=".9" opacity=".23"/><circle cx="92" cy="44" r=".9" opacity=".23"/><circle cx="92" cy="60" r=".9" opacity=".23"/><circle cx="92" cy="76" r=".9" opacity=".23"/><circle cx="92" cy="92" r=".9" opacity=".23"/><circle cx="92" cy="108" r=".9" opacity=".23"/><circle cx="92" cy="124" r=".9" opacity=".23"/><circle cx="92" cy="140" r=".9" opacity=".23"/><circle cx="92" cy="156" r=".9" opacity=".23"/><circle cx="108" cy="12" r=".9" opacity=".23"/><circle cx="108" cy="28" r=".9" opacity=".23"/><circle cx="108" cy="44" r=".9" opacity=".23"/><circle cx="108" cy="60" r=".9" opacity=".23"/><circle cx="108" cy="76" r=".9" opacity=".23"/><circle cx="108" cy="92" r=".9" opacity=".23"/><circle cx="108" cy="108" r=".9" opacity=".23"/><circle cx="108" cy="124" r=".9" opacity=".23"/><circle cx="108" cy="140" r=".9" opacity=".23"/><circle cx="108" cy="156" r=".9" opacity=".23"/><circle cx="124" cy="12" r=".9" opacity=".23"/><circle cx="124" cy="28" r=".9" opacity=".23"/><circle cx="124" cy="44" r=".9" opacity=".23"/><circle cx="124" cy="60" r=".9" opacity=".23"/><circle cx="124" cy="76" r=".9" opacity=".23"/><circle cx="124" cy="92" r=".9" opacity=".23"/><circle cx="124" cy="108" r=".9" opacity=".23"/><circle cx="124" cy="124" r=".9" opacity=".23"/><circle cx="124" cy="140" r=".9" opacity=".23"/><circle cx="124" cy="156" r=".9" opacity=".23"/><circle cx="140" cy="12" r=".9" opacity=".23"/><circle cx="140" cy="28" r=".9" opacity=".23"/><circle cx="140" cy="44" r=".9" opacity=".23"/><circle cx="140" cy="60" r=".9" opacity=".23"/><circle cx="140" cy="76" r=".9" opacity=".23"/><circle cx="140" cy="92" r=".9" opacity=".23"/><circle cx="140" cy="108" r=".9" opacity=".23"/><circle cx="140" cy="124" r=".9" opacity=".23"/><circle cx="140" cy="140" r=".9" opacity=".23"/><circle cx="140" cy="156" r=".9" opacity=".23"/><circle cx="156" cy="12" r=".9" opacity=".23"/><circle cx="156" cy="28" r=".9" opacity=".23"/><circle cx="156" cy="44" r=".9" opacity=".23"/><circle cx="156" cy="60" r=".9" opacity=".23"/><circle cx="156" cy="76" r=".9" opacity=".23"/><circle cx="156" cy="92" r=".9" opacity=".23"/><circle cx="156" cy="108" r=".9" opacity=".23"/><circle cx="156" cy="124" r=".9" opacity=".23"/><circle cx="156" cy="140" r=".9" opacity=".23"/><circle cx="156" cy="156" r=".9" opacity=".23"/><circle cx="172" cy="12" r=".9" opacity=".23"/><circle cx="172" cy="28" r=".9" opacity=".23"/><circle cx="172" cy="44" r=".9" opacity=".23"/><circle cx="172" cy="60" r=".9" opacity=".23"/><circle cx="172" cy="76" r=".9" opacity=".23"/><circle cx="172" cy="92" r=".9" opacity=".23"/><circle cx="172" cy="108" r=".9" opacity=".23"/><circle cx="172" cy="124" r=".9" opacity=".23"/><circle cx="172" cy="140" r=".9" opacity=".23"/><circle cx="172" cy="156" r=".9" opacity=".23"/><circle cx="188" cy="12" r=".9" opacity=".23"/><circle cx="188" cy="28" r=".9" opacity=".23"/><circle cx="188" cy="44" r=".9" opacity=".23"/><circle cx="188" cy="60" r=".9" opacity=".23"/><circle cx="188" cy="76" r=".9" opacity=".23"/><circle cx="188" cy="92" r=".9" opacity=".23"/><circle cx="188" cy="108" r=".9" opacity=".23"/><circle cx="188" cy="124" r=".9" opacity=".23"/><circle cx="188" cy="140" r=".9" opacity=".23"/><circle cx="188" cy="156" r=".9" opacity=".23"/><circle cx="204" cy="12" r=".9" opacity=".23"/><circle cx="204" cy="28" r=".9" opacity=".23"/><circle cx="204" cy="44" r=".9" opacity=".23"/><circle cx="204" cy="60" r=".9" opacity=".23"/><circle cx="204" cy="76" r=".9" opacity=".23"/><circle cx="204" cy="92" r=".9" opacity=".23"/><circle cx="204" cy="108" r=".9" opacity=".23"/><circle cx="204" cy="124" r=".9" opacity=".23"/><circle cx="204" cy="140" r=".9" opacity=".23"/><circle cx="204" cy="156" r=".9" opacity=".23"/><circle cx="220" cy="12" r=".9" opacity=".23"/><circle cx="220" cy="28" r=".9" opacity=".23"/><circle cx="220" cy="44" r=".9" opacity=".23"/><circle cx="220" cy="60" r=".9" opacity=".23"/><circle cx="220" cy="76" r=".9" opacity=".23"/><circle cx="220" cy="92" r=".9" opacity=".23"/><circle cx="220" cy="108" r=".9" opacity=".23"/><circle cx="220" cy="124" r=".9" opacity=".23"/><circle cx="220" cy="140" r=".9" opacity=".23"/><circle cx="220" cy="156" r=".9" opacity=".23"/><circle cx="236" cy="12" r=".9" opacity=".23"/><circle cx="236" cy="28" r=".9" opacity=".23"/><circle cx="236" cy="44" r=".9" opacity=".23"/><circle cx="236" cy="60" r=".9" opacity=".23"/><circle cx="236" cy="76" r=".9" opacity=".23"/><circle cx="236" cy="92" r=".9" opacity=".23"/><circle cx="236" cy="108" r=".9" opacity=".23"/><circle cx="236" cy="124" r=".9" opacity=".23"/><circle cx="236" cy="140" r=".9" opacity=".23"/><circle cx="236" cy="156" r=".9" opacity=".23"/><circle cx="252" cy="12" r=".9" opacity=".23"/><circle cx="252" cy="28" r=".9" opacity=".23"/><circle cx="252" cy="44" r=".9" opacity=".23"/><circle cx="252" cy="60" r=".9" opacity=".23"/><circle cx="252" cy="76" r=".9" opacity=".23"/><circle cx="252" cy="92" r=".9" opacity=".23"/><circle cx="252" cy="108" r=".9" opacity=".23"/><circle cx="252" cy="124" r=".9" opacity=".23"/><circle cx="252" cy="140" r=".9" opacity=".23"/><circle cx="252" cy="156" r=".9" opacity=".23"/><circle cx="268" cy="12" r=".9" opacity=".23"/><circle cx="268" cy="28" r=".9" opacity=".23"/><circle cx="268" cy="44" r=".9" opacity=".23"/><circle cx="268" cy="60" r=".9" opacity=".23"/><circle cx="268" cy="76" r=".9" opacity=".23"/><circle cx="268" cy="92" r=".9" opacity=".23"/><circle cx="268" cy="108" r=".9" opacity=".23"/><circle cx="268" cy="124" r=".9" opacity=".23"/><circle cx="268" cy="140" r=".9" opacity=".23"/><circle cx="268" cy="156" r=".9" opacity=".23"/><circle cx="284" cy="12" r=".9" opacity=".23"/><circle cx="284" cy="28" r=".9" opacity=".23"/><circle cx="284" cy="44" r=".9" opacity=".23"/><circle cx="284" cy="60" r=".9" opacity=".23"/><circle cx="284" cy="76" r=".9" opacity=".23"/><circle cx="284" cy="92" r=".9" opacity=".23"/><circle cx="284" cy="108" r=".9" opacity=".23"/><circle cx="284" cy="124" r=".9" opacity=".23"/><circle cx="284" cy="140" r=".9" opacity=".23"/><circle cx="284" cy="156" r=".9" opacity=".23"/><circle cx="300" cy="12" r=".9" opacity=".23"/><circle cx="300" cy="28" r=".9" opacity=".23"/><circle cx="300" cy="44" r=".9" opacity=".23"/><circle cx="300" cy="60" r=".9" opacity=".23"/><circle cx="300" cy="76" r=".9" opacity=".23"/><circle cx="300" cy="92" r=".9" opacity=".23"/><circle cx="300" cy="108" r=".9" opacity=".23"/><circle cx="300" cy="124" r=".9" opacity=".23"/><circle cx="300" cy="140" r=".9" opacity=".23"/><circle cx="300" cy="156" r=".9" opacity=".23"/><circle cx="316" cy="12" r=".9" opacity=".23"/><circle cx="316" cy="28" r=".9" opacity=".23"/><circle cx="316" cy="44" r=".9" opacity=".23"/><circle cx="316" cy="60" r=".9" opacity=".23"/><circle cx="316" cy="76" r=".9" opacity=".23"/><circle cx="316" cy="92" r=".9" opacity=".23"/><circle cx="316" cy="108" r=".9" opacity=".23"/><circle cx="316" cy="124" r=".9" opacity=".23"/><circle cx="316" cy="140" r=".9" opacity=".23"/><circle cx="316" cy="156" r=".9" opacity=".23"/><circle cx="332" cy="12" r=".9" opacity=".23"/><circle cx="332" cy="28" r=".9" opacity=".23"/><circle cx="332" cy="44" r=".9" opacity=".23"/><circle cx="332" cy="60" r=".9" opacity=".23"/><circle cx="332" cy="76" r=".9" opacity=".23"/><circle cx="332" cy="92" r=".9" opacity=".23"/><circle cx="332" cy="108" r=".9" opacity=".23"/><circle cx="332" cy="124" r=".9" opacity=".23"/><circle cx="332" cy="140" r=".9" opacity=".23"/><circle cx="332" cy="156" r=".9" opacity=".23"/><circle cx="348" cy="12" r=".9" opacity=".23"/><circle cx="348" cy="28" r=".9" opacity=".23"/><circle cx="348" cy="44" r=".9" opacity=".23"/><circle cx="348" cy="60" r=".9" opacity=".23"/><circle cx="348" cy="76" r=".9" opacity=".23"/><circle cx="348" cy="92" r=".9" opacity=".23"/><circle cx="348" cy="108" r=".9" opacity=".23"/><circle cx="348" cy="124" r=".9" opacity=".23"/><circle cx="348" cy="140" r=".9" opacity=".23"/><circle cx="348" cy="156" r=".9" opacity=".23"/><rect x="74" y="20" width="113" height="107" rx="7" fill="#221d47" stroke="#bb9aff"/><rect x="108" y="28" width="113" height="107" rx="7" fill="#221d47" stroke="#bb9aff"/><rect x="142" y="36" width="113" height="107" rx="7" fill="#221d47" stroke="#bb9aff"/><rect x="156" y="51" width="65" height="4" rx="2" opacity="0.35"/><rect x="156" y="64" width="82" height="4" rx="2" opacity="0.35"/><rect x="156" y="77" width="47" height="4" rx="2" opacity="1"/><rect x="156" y="90" width="70" height="4" rx="2" opacity="1"/><rect x="156" y="103" width="82" height="4" rx="2" opacity="0.35"/><rect x="156" y="116" width="48" height="4" rx="2" opacity="0.35"/><circle cx="255" cy="103" r="25" fill="#392e6d" stroke="#c9abff" stroke-width="3"/><path d="M274 121l19 19" stroke="#c9abff" stroke-width="6"/><text x="245" y="109" font-size="17">[1]</text></g></svg><small>Search · RAG</small><h3>DocuMind AI</h3><p>Ask questions about documents and trace answers to the source passages and page numbers. Compare two ways of splitting the text.</p><div class="routes"><a href="https://ahmadmuntaja975-ops.github.io/DocuMind-Ai/" target="_blank" rel="noopener noreferrer">Open site ↗</a><a href="https://github.com/ahmadmuntaja975-ops/DocuMind-Ai" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article><article class="spot"><svg viewBox="0 0 360 165" aria-hidden="true"><rect width="360" height="165" fill="#10142b"/><g fill="#78b9ff"><circle cx="12" cy="12" r=".9" opacity=".23"/><circle cx="12" cy="28" r=".9" opacity=".23"/><circle cx="12" cy="44" r=".9" opacity=".23"/><circle cx="12" cy="60" r=".9" opacity=".23"/><circle cx="12" cy="76" r=".9" opacity=".23"/><circle cx="12" cy="92" r=".9" opacity=".23"/><circle cx="12" cy="108" r=".9" opacity=".23"/><circle cx="12" cy="124" r=".9" opacity=".23"/><circle cx="12" cy="140" r=".9" opacity=".23"/><circle cx="12" cy="156" r=".9" opacity=".23"/><circle cx="28" cy="12" r=".9" opacity=".23"/><circle cx="28" cy="28" r=".9" opacity=".23"/><circle cx="28" cy="44" r=".9" opacity=".23"/><circle cx="28" cy="60" r=".9" opacity=".23"/><circle cx="28" cy="76" r=".9" opacity=".23"/><circle cx="28" cy="92" r=".9" opacity=".23"/><circle cx="28" cy="108" r=".9" opacity=".23"/><circle cx="28" cy="124" r=".9" opacity=".23"/><circle cx="28" cy="140" r=".9" opacity=".23"/><circle cx="28" cy="156" r=".9" opacity=".23"/><circle cx="44" cy="12" r=".9" opacity=".23"/><circle cx="44" cy="28" r=".9" opacity=".23"/><circle cx="44" cy="44" r=".9" opacity=".23"/><circle cx="44" cy="60" r=".9" opacity=".23"/><circle cx="44" cy="76" r=".9" opacity=".23"/><circle cx="44" cy="92" r=".9" opacity=".23"/><circle cx="44" cy="108" r=".9" opacity=".23"/><circle cx="44" cy="124" r=".9" opacity=".23"/><circle cx="44" cy="140" r=".9" opacity=".23"/><circle cx="44" cy="156" r=".9" opacity=".23"/><circle cx="60" cy="12" r=".9" opacity=".23"/><circle cx="60" cy="28" r=".9" opacity=".23"/><circle cx="60" cy="44" r=".9" opacity=".23"/><circle cx="60" cy="60" r=".9" opacity=".23"/><circle cx="60" cy="76" r=".9" opacity=".23"/><circle cx="60" cy="92" r=".9" opacity=".23"/><circle cx="60" cy="108" r=".9" opacity=".23"/><circle cx="60" cy="124" r=".9" opacity=".23"/><circle cx="60" cy="140" r=".9" opacity=".23"/><circle cx="60" cy="156" r=".9" opacity=".23"/><circle cx="76" cy="12" r=".9" opacity=".23"/><circle cx="76" cy="28" r=".9" opacity=".23"/><circle cx="76" cy="44" r=".9" opacity=".23"/><circle cx="76" cy="60" r=".9" opacity=".23"/><circle cx="76" cy="76" r=".9" opacity=".23"/><circle cx="76" cy="92" r=".9" opacity=".23"/><circle cx="76" cy="108" r=".9" opacity=".23"/><circle cx="76" cy="124" r=".9" opacity=".23"/><circle cx="76" cy="140" r=".9" opacity=".23"/><circle cx="76" cy="156" r=".9" opacity=".23"/><circle cx="92" cy="12" r=".9" opacity=".23"/><circle cx="92" cy="28" r=".9" opacity=".23"/><circle cx="92" cy="44" r=".9" opacity=".23"/><circle cx="92" cy="60" r=".9" opacity=".23"/><circle cx="92" cy="76" r=".9" opacity=".23"/><circle cx="92" cy="92" r=".9" opacity=".23"/><circle cx="92" cy="108" r=".9" opacity=".23"/><circle cx="92" cy="124" r=".9" opacity=".23"/><circle cx="92" cy="140" r=".9" opacity=".23"/><circle cx="92" cy="156" r=".9" opacity=".23"/><circle cx="108" cy="12" r=".9" opacity=".23"/><circle cx="108" cy="28" r=".9" opacity=".23"/><circle cx="108" cy="44" r=".9" opacity=".23"/><circle cx="108" cy="60" r=".9" opacity=".23"/><circle cx="108" cy="76" r=".9" opacity=".23"/><circle cx="108" cy="92" r=".9" opacity=".23"/><circle cx="108" cy="108" r=".9" opacity=".23"/><circle cx="108" cy="124" r=".9" opacity=".23"/><circle cx="108" cy="140" r=".9" opacity=".23"/><circle cx="108" cy="156" r=".9" opacity=".23"/><circle cx="124" cy="12" r=".9" opacity=".23"/><circle cx="124" cy="28" r=".9" opacity=".23"/><circle cx="124" cy="44" r=".9" opacity=".23"/><circle cx="124" cy="60" r=".9" opacity=".23"/><circle cx="124" cy="76" r=".9" opacity=".23"/><circle cx="124" cy="92" r=".9" opacity=".23"/><circle cx="124" cy="108" r=".9" opacity=".23"/><circle cx="124" cy="124" r=".9" opacity=".23"/><circle cx="124" cy="140" r=".9" opacity=".23"/><circle cx="124" cy="156" r=".9" opacity=".23"/><circle cx="140" cy="12" r=".9" opacity=".23"/><circle cx="140" cy="28" r=".9" opacity=".23"/><circle cx="140" cy="44" r=".9" opacity=".23"/><circle cx="140" cy="60" r=".9" opacity=".23"/><circle cx="140" cy="76" r=".9" opacity=".23"/><circle cx="140" cy="92" r=".9" opacity=".23"/><circle cx="140" cy="108" r=".9" opacity=".23"/><circle cx="140" cy="124" r=".9" opacity=".23"/><circle cx="140" cy="140" r=".9" opacity=".23"/><circle cx="140" cy="156" r=".9" opacity=".23"/><circle cx="156" cy="12" r=".9" opacity=".23"/><circle cx="156" cy="28" r=".9" opacity=".23"/><circle cx="156" cy="44" r=".9" opacity=".23"/><circle cx="156" cy="60" r=".9" opacity=".23"/><circle cx="156" cy="76" r=".9" opacity=".23"/><circle cx="156" cy="92" r=".9" opacity=".23"/><circle cx="156" cy="108" r=".9" opacity=".23"/><circle cx="156" cy="124" r=".9" opacity=".23"/><circle cx="156" cy="140" r=".9" opacity=".23"/><circle cx="156" cy="156" r=".9" opacity=".23"/><circle cx="172" cy="12" r=".9" opacity=".23"/><circle cx="172" cy="28" r=".9" opacity=".23"/><circle cx="172" cy="44" r=".9" opacity=".23"/><circle cx="172" cy="60" r=".9" opacity=".23"/><circle cx="172" cy="76" r=".9" opacity=".23"/><circle cx="172" cy="92" r=".9" opacity=".23"/><circle cx="172" cy="108" r=".9" opacity=".23"/><circle cx="172" cy="124" r=".9" opacity=".23"/><circle cx="172" cy="140" r=".9" opacity=".23"/><circle cx="172" cy="156" r=".9" opacity=".23"/><circle cx="188" cy="12" r=".9" opacity=".23"/><circle cx="188" cy="28" r=".9" opacity=".23"/><circle cx="188" cy="44" r=".9" opacity=".23"/><circle cx="188" cy="60" r=".9" opacity=".23"/><circle cx="188" cy="76" r=".9" opacity=".23"/><circle cx="188" cy="92" r=".9" opacity=".23"/><circle cx="188" cy="108" r=".9" opacity=".23"/><circle cx="188" cy="124" r=".9" opacity=".23"/><circle cx="188" cy="140" r=".9" opacity=".23"/><circle cx="188" cy="156" r=".9" opacity=".23"/><circle cx="204" cy="12" r=".9" opacity=".23"/><circle cx="204" cy="28" r=".9" opacity=".23"/><circle cx="204" cy="44" r=".9" opacity=".23"/><circle cx="204" cy="60" r=".9" opacity=".23"/><circle cx="204" cy="76" r=".9" opacity=".23"/><circle cx="204" cy="92" r=".9" opacity=".23"/><circle cx="204" cy="108" r=".9" opacity=".23"/><circle cx="204" cy="124" r=".9" opacity=".23"/><circle cx="204" cy="140" r=".9" opacity=".23"/><circle cx="204" cy="156" r=".9" opacity=".23"/><circle cx="220" cy="12" r=".9" opacity=".23"/><circle cx="220" cy="28" r=".9" opacity=".23"/><circle cx="220" cy="44" r=".9" opacity=".23"/><circle cx="220" cy="60" r=".9" opacity=".23"/><circle cx="220" cy="76" r=".9" opacity=".23"/><circle cx="220" cy="92" r=".9" opacity=".23"/><circle cx="220" cy="108" r=".9" opacity=".23"/><circle cx="220" cy="124" r=".9" opacity=".23"/><circle cx="220" cy="140" r=".9" opacity=".23"/><circle cx="220" cy="156" r=".9" opacity=".23"/><circle cx="236" cy="12" r=".9" opacity=".23"/><circle cx="236" cy="28" r=".9" opacity=".23"/><circle cx="236" cy="44" r=".9" opacity=".23"/><circle cx="236" cy="60" r=".9" opacity=".23"/><circle cx="236" cy="76" r=".9" opacity=".23"/><circle cx="236" cy="92" r=".9" opacity=".23"/><circle cx="236" cy="108" r=".9" opacity=".23"/><circle cx="236" cy="124" r=".9" opacity=".23"/><circle cx="236" cy="140" r=".9" opacity=".23"/><circle cx="236" cy="156" r=".9" opacity=".23"/><circle cx="252" cy="12" r=".9" opacity=".23"/><circle cx="252" cy="28" r=".9" opacity=".23"/><circle cx="252" cy="44" r=".9" opacity=".23"/><circle cx="252" cy="60" r=".9" opacity=".23"/><circle cx="252" cy="76" r=".9" opacity=".23"/><circle cx="252" cy="92" r=".9" opacity=".23"/><circle cx="252" cy="108" r=".9" opacity=".23"/><circle cx="252" cy="124" r=".9" opacity=".23"/><circle cx="252" cy="140" r=".9" opacity=".23"/><circle cx="252" cy="156" r=".9" opacity=".23"/><circle cx="268" cy="12" r=".9" opacity=".23"/><circle cx="268" cy="28" r=".9" opacity=".23"/><circle cx="268" cy="44" r=".9" opacity=".23"/><circle cx="268" cy="60" r=".9" opacity=".23"/><circle cx="268" cy="76" r=".9" opacity=".23"/><circle cx="268" cy="92" r=".9" opacity=".23"/><circle cx="268" cy="108" r=".9" opacity=".23"/><circle cx="268" cy="124" r=".9" opacity=".23"/><circle cx="268" cy="140" r=".9" opacity=".23"/><circle cx="268" cy="156" r=".9" opacity=".23"/><circle cx="284" cy="12" r=".9" opacity=".23"/><circle cx="284" cy="28" r=".9" opacity=".23"/><circle cx="284" cy="44" r=".9" opacity=".23"/><circle cx="284" cy="60" r=".9" opacity=".23"/><circle cx="284" cy="76" r=".9" opacity=".23"/><circle cx="284" cy="92" r=".9" opacity=".23"/><circle cx="284" cy="108" r=".9" opacity=".23"/><circle cx="284" cy="124" r=".9" opacity=".23"/><circle cx="284" cy="140" r=".9" opacity=".23"/><circle cx="284" cy="156" r=".9" opacity=".23"/><circle cx="300" cy="12" r=".9" opacity=".23"/><circle cx="300" cy="28" r=".9" opacity=".23"/><circle cx="300" cy="44" r=".9" opacity=".23"/><circle cx="300" cy="60" r=".9" opacity=".23"/><circle cx="300" cy="76" r=".9" opacity=".23"/><circle cx="300" cy="92" r=".9" opacity=".23"/><circle cx="300" cy="108" r=".9" opacity=".23"/><circle cx="300" cy="124" r=".9" opacity=".23"/><circle cx="300" cy="140" r=".9" opacity=".23"/><circle cx="300" cy="156" r=".9" opacity=".23"/><circle cx="316" cy="12" r=".9" opacity=".23"/><circle cx="316" cy="28" r=".9" opacity=".23"/><circle cx="316" cy="44" r=".9" opacity=".23"/><circle cx="316" cy="60" r=".9" opacity=".23"/><circle cx="316" cy="76" r=".9" opacity=".23"/><circle cx="316" cy="92" r=".9" opacity=".23"/><circle cx="316" cy="108" r=".9" opacity=".23"/><circle cx="316" cy="124" r=".9" opacity=".23"/><circle cx="316" cy="140" r=".9" opacity=".23"/><circle cx="316" cy="156" r=".9" opacity=".23"/><circle cx="332" cy="12" r=".9" opacity=".23"/><circle cx="332" cy="28" r=".9" opacity=".23"/><circle cx="332" cy="44" r=".9" opacity=".23"/><circle cx="332" cy="60" r=".9" opacity=".23"/><circle cx="332" cy="76" r=".9" opacity=".23"/><circle cx="332" cy="92" r=".9" opacity=".23"/><circle cx="332" cy="108" r=".9" opacity=".23"/><circle cx="332" cy="124" r=".9" opacity=".23"/><circle cx="332" cy="140" r=".9" opacity=".23"/><circle cx="332" cy="156" r=".9" opacity=".23"/><circle cx="348" cy="12" r=".9" opacity=".23"/><circle cx="348" cy="28" r=".9" opacity=".23"/><circle cx="348" cy="44" r=".9" opacity=".23"/><circle cx="348" cy="60" r=".9" opacity=".23"/><circle cx="348" cy="76" r=".9" opacity=".23"/><circle cx="348" cy="92" r=".9" opacity=".23"/><circle cx="348" cy="108" r=".9" opacity=".23"/><circle cx="348" cy="124" r=".9" opacity=".23"/><circle cx="348" cy="140" r=".9" opacity=".23"/><circle cx="348" cy="156" r=".9" opacity=".23"/><polyline points="15,74.2 19,77.5 23,80.6 27,83.5 31,86.2 35,88.6 39,90.8 43,92.7 47,94.2 51,95.4 55,96.3 59,96.8 63,97.0 67,96.8 71,96.3 75,95.3 79,94.1 83,92.5 87,90.6 91,88.4 95,86.0 99,83.3 103,80.3 107,77.2 111,73.9 115,70.5 119,67.0 123,63.4 127,59.8 131,56.2 135,52.7 139,49.2 143,45.9 147,42.7 151,39.7 155,36.9 159,34.4 163,32.1 167,30.1 171,28.4 175,27.0 179,26.0 183,25.3 187,25.0 191,25.1 195,25.5 199,26.2 203,27.3 207,28.8 211,30.5 215,32.6 219,35.0 223,37.6 227,40.4 231,43.5 235,46.7 239,50.1 243,53.6 247,57.1 251,60.7 255,64.3 259,67.9 263,71.4 267,74.7 271,78.0 275,81.1 279,84.0 283,86.6 287,89.0 291,91.1 295,92.9 299,94.4 303,95.6 307,96.4 311,96.9 315,97.0 319,96.7 323,96.1 327,95.2 331,93.9 335,92.2 339,90.3 343,88.0 347,85.5" fill="none" stroke="#78b9ff" opacity="0.32" stroke-width="1.6"/><polyline points="15,82.8 19,85.9 23,88.7 27,91.3 31,93.6 35,95.6 39,97.4 43,98.8 47,99.9 51,100.6 55,100.9 59,101.0 63,100.6 67,99.9 71,98.9 75,97.5 79,95.7 83,93.7 87,91.4 91,88.8 95,86.0 99,83.0 103,79.8 107,76.5 111,73.0 115,69.4 119,65.9 123,62.3 127,58.7 131,55.2 135,51.8 139,48.5 143,45.4 147,42.5 151,39.8 155,37.3 159,35.2 163,33.3 167,31.8 171,30.6 175,29.7 179,29.2 183,29.0 187,29.2 191,29.8 195,30.7 199,31.9 203,33.5 207,35.4 211,37.6 215,40.1 219,42.8 223,45.7 227,48.8 231,52.1 235,55.6 239,59.1 243,62.6 247,66.2 251,69.8 255,73.4 259,76.8 263,80.2 267,83.3 271,86.3 275,89.1 279,91.7 283,94.0 287,95.9 291,97.6 295,99.0 299,100.0 303,100.7 307,101.0 311,100.9 315,100.5 319,99.8 323,98.6 327,97.2 331,95.4 335,93.4 339,91.0 343,88.4 347,85.5" fill="none" stroke="#78b9ff" opacity="0.38" stroke-width="1.6"/><polyline points="15,91.1 19,93.8 23,96.3 27,98.5 31,100.4 35,102.0 39,103.3 43,104.2 47,104.8 51,105.0 55,104.9 59,104.4 63,103.5 67,102.3 71,100.8 75,98.9 79,96.8 83,94.3 87,91.7 91,88.8 95,85.7 99,82.4 103,79.0 107,75.5 111,71.9 115,68.3 119,64.7 123,61.2 127,57.7 131,54.3 135,51.1 139,48.1 143,45.3 147,42.7 151,40.4 155,38.3 159,36.6 163,35.2 167,34.1 171,33.4 175,33.0 179,33.0 183,33.4 187,34.1 191,35.2 195,36.6 199,38.3 203,40.3 207,42.6 211,45.2 215,48.0 219,51.0 223,54.2 227,57.6 231,61.1 235,64.6 239,68.2 243,71.8 247,75.4 251,78.9 255,82.3 259,85.5 263,88.7 267,91.6 271,94.3 275,96.7 279,98.8 283,100.7 287,102.3 291,103.5 295,104.3 299,104.8 303,105.0 307,104.8 311,104.2 315,103.3 319,102.1 323,100.5 327,98.6 331,96.4 335,93.9 339,91.2 343,88.2 347,85.1" fill="none" stroke="#78b9ff" opacity="0.44" stroke-width="1.6"/><polyline points="15,98.9 19,101.3 23,103.4 27,105.1 31,106.6 35,107.7 39,108.5 43,108.9 47,109.0 51,108.7 55,108.0 59,107.0 63,105.7 67,104.0 71,102.0 75,99.8 79,97.2 83,94.4 87,91.4 91,88.3 95,84.9 99,81.5 103,78.0 107,74.4 111,70.8 115,67.2 119,63.7 123,60.3 127,57.0 131,53.8 135,50.9 139,48.1 143,45.7 147,43.5 151,41.6 155,40.0 159,38.7 163,37.8 167,37.2 171,37.0 175,37.1 179,37.7 183,38.5 187,39.7 191,41.3 195,43.1 199,45.3 203,47.7 207,50.4 211,53.3 215,56.4 219,59.7 223,63.1 227,66.6 231,70.1 235,73.7 239,77.3 243,80.9 247,84.3 251,87.7 255,90.9 259,93.9 263,96.7 267,99.3 271,101.7 275,103.7 279,105.4 283,106.8 287,107.9 291,108.6 295,109.0 299,109.0 303,108.6 307,107.9 311,106.8 315,105.4 319,103.7 323,101.7 327,99.4 331,96.8 335,94.0 339,90.9 343,87.7 347,84.4" fill="none" stroke="#78b9ff" opacity="0.5" stroke-width="1.6"/><polyline points="15,106.2 19,108.2 23,109.8 27,111.1 31,112.1 35,112.7 39,113.0 43,112.9 47,112.4 51,111.6 55,110.5 59,109.0 63,107.2 67,105.1 71,102.7 75,100.1 79,97.2 83,94.1 87,90.9 91,87.5 95,84.0 99,80.4 103,76.8 107,73.2 111,69.7 115,66.2 119,62.8 123,59.6 127,56.5 131,53.7 135,51.1 139,48.7 143,46.6 147,44.8 151,43.4 155,42.3 159,41.5 163,41.1 167,41.0 171,41.3 175,42.0 179,43.0 183,44.3 187,46.0 191,48.0 195,50.3 199,52.8 203,55.6 207,58.6 211,61.8 215,65.1 219,68.6 223,72.1 227,75.7 231,79.3 235,82.9 239,86.4 243,89.8 247,93.1 251,96.2 255,99.2 259,101.9 263,104.4 267,106.6 271,108.5 275,110.1 279,111.3 283,112.2 287,112.8 291,113.0 295,112.8 299,112.3 303,111.5 307,110.3 311,108.7 315,106.9 319,104.7 323,102.3 327,99.6 331,96.7 335,93.6 339,90.3 343,86.9 347,83.4" fill="none" stroke="#78b9ff" opacity="0.56" stroke-width="1.6"/><polyline points="15,112.9 19,114.4 23,115.6 27,116.4 31,116.9 35,117.0 39,116.7 43,116.1 47,115.2 51,113.9 55,112.3 59,110.3 63,108.1 67,105.6 71,102.9 75,99.9 79,96.7 83,93.4 87,90.0 91,86.5 95,82.9 99,79.3 103,75.7 107,72.2 111,68.7 115,65.4 119,62.3 123,59.3 127,56.5 131,54.0 135,51.8 139,49.8 143,48.2 147,46.9 151,45.9 155,45.3 159,45.0 163,45.1 167,45.6 171,46.4 175,47.5 179,49.0 183,50.8 187,52.9 191,55.3 195,58.0 199,60.9 203,63.9 207,67.2 211,70.6 215,74.1 219,77.6 223,81.2 227,84.8 231,88.4 235,91.8 239,95.2 243,98.5 247,101.5 251,104.4 255,107.0 259,109.3 263,111.4 267,113.2 271,114.6 275,115.7 279,116.5 283,116.9 287,117.0 291,116.7 295,116.0 299,115.0 303,113.6 307,112.0 311,110.0 315,107.7 319,105.2 323,102.4 327,99.4 331,96.2 335,92.9 339,89.4 343,85.9 347,82.3" fill="none" stroke="#78b9ff" opacity="0.62" stroke-width="1.6"/><polyline points="15,119.0 19,120.0 23,120.7 27,121.0 31,120.9 35,120.5 39,119.8 43,118.7 47,117.2 51,115.5 55,113.4 59,111.1 63,108.5 67,105.6 71,102.6 75,99.3 79,96.0 83,92.5 87,88.9 91,85.3 95,81.7 99,78.2 103,74.7 107,71.3 111,68.0 115,65.0 119,62.1 123,59.4 127,57.0 131,54.9 135,53.1 139,51.6 143,50.4 147,49.6 151,49.1 155,49.0 159,49.3 163,49.9 167,50.8 171,52.1 175,53.8 179,55.7 183,57.9 187,60.4 191,63.2 195,66.2 199,69.3 203,72.6 207,76.1 211,79.6 215,83.2 219,86.8 223,90.3 227,93.9 231,97.3 235,100.6 239,103.8 243,106.8 247,109.5 251,112.0 255,114.3 259,116.2 263,117.8 267,119.2 271,120.1 275,120.7 279,121.0 283,120.9 287,120.4 291,119.6 295,118.5 299,117.0 303,115.1 307,113.0 311,110.6 315,108.0 319,105.1 323,102.0 327,98.8 331,95.4 335,91.9 339,88.3 343,84.7 347,81.1" fill="none" stroke="#78b9ff" opacity="0.6799999999999999" stroke-width="1.6"/><polyline points="15,124.3 19,124.8 23,125.0 27,124.8 31,124.3 35,123.3 39,122.1 43,120.5 47,118.6 51,116.4 55,114.0 59,111.3 63,108.3 67,105.2 71,101.9 75,98.5 79,95.0 83,91.4 87,87.8 91,84.2 95,80.7 99,77.2 103,73.9 107,70.7 111,67.7 115,64.9 119,62.4 123,60.1 127,58.1 131,56.4 135,55.0 139,54.0 143,53.3 147,53.0 151,53.1 155,53.5 159,54.2 163,55.3 167,56.8 171,58.5 175,60.6 179,63.0 183,65.6 187,68.4 191,71.5 195,74.7 199,78.1 203,81.6 207,85.1 211,88.7 215,92.3 219,95.9 223,99.4 227,102.7 231,106.0 235,109.1 239,112.0 243,114.6 247,117.0 251,119.1 255,120.9 259,122.4 263,123.6 267,124.4 271,124.9 275,125.0 279,124.7 283,124.1 287,123.2 291,121.9 295,120.2 299,118.3 303,116.0 307,113.5 311,110.8 315,107.8 319,104.7 323,101.3 327,97.9 331,94.4 335,90.8 339,87.2 343,83.6 347,80.1" fill="none" stroke="#78b9ff" opacity="0.74" stroke-width="1.6"/><polyline points="15,128.9 19,129.0 23,128.6 27,127.9 31,126.9 35,125.5 39,123.7 43,121.7 47,119.4 51,116.8 55,114.0 59,111.0 63,107.8 67,104.5 71,101.0 75,97.4 79,93.9 83,90.3 87,86.7 91,83.2 95,79.8 99,76.5 103,73.4 107,70.5 111,67.8 115,65.3 119,63.2 123,61.3 127,59.8 131,58.6 135,57.7 139,57.2 143,57.0 147,57.2 151,57.8 155,58.7 159,59.9 163,61.5 167,63.4 171,65.6 175,68.1 179,70.8 183,73.7 187,76.8 191,80.1 195,83.6 199,87.1 203,90.6 207,94.2 211,97.8 215,101.4 219,104.8 223,108.2 227,111.3 231,114.3 235,117.1 239,119.7 243,122.0 247,123.9 251,125.6 255,127.0 259,128.0 263,128.7 267,129.0 271,128.9 275,128.5 279,127.8 283,126.6 287,125.2 291,123.4 295,121.4 299,119.0 303,116.4 307,113.5 311,110.5 315,107.2 319,103.9 323,100.4 327,96.8 331,93.2 335,89.7 339,86.1 343,82.6 347,79.2" fill="none" stroke="#78b9ff" opacity="0.8" stroke-width="1.6"/><polyline points="15,132.9 19,132.4 23,131.5 27,130.3 31,128.8 35,126.9 39,124.8 43,122.3 47,119.7 51,116.8 55,113.7 59,110.4 63,107.0 67,103.5 71,99.9 75,96.3 79,92.7 83,89.2 87,85.7 91,82.3 95,79.1 99,76.1 103,73.3 107,70.7 111,68.4 115,66.3 119,64.6 123,63.2 127,62.1 131,61.4 135,61.0 139,61.0 143,61.4 147,62.1 151,63.2 155,64.6 159,66.3 163,68.3 167,70.6 171,73.2 175,76.0 179,79.0 183,82.2 187,85.6 191,89.1 195,92.6 199,96.2 203,99.8 207,103.4 211,106.9 215,110.3 219,113.5 223,116.7 227,119.6 231,122.3 235,124.7 239,126.8 243,128.7 247,130.3 251,131.5 255,132.3 259,132.8 263,133.0 267,132.8 271,132.2 275,131.3 279,130.1 283,128.5 287,126.6 291,124.4 295,121.9 299,119.2 303,116.2 307,113.1 311,109.8 315,106.4 319,102.9 323,99.3 327,95.7 331,92.1 335,88.6 339,85.1 343,81.8 347,78.6" fill="none" stroke="#78b9ff" opacity="0.8600000000000001" stroke-width="1.6"/><polyline points="15,136.0 19,135.0 23,133.7 27,132.0 31,130.0 35,127.8 39,125.2 43,122.4 47,119.4 51,116.3 55,112.9 59,109.5 63,106.0 67,102.4 71,98.8 75,95.2 79,91.7 83,88.3 87,85.0 91,81.8 95,78.9 99,76.1 103,73.7 107,71.5 111,69.6 115,68.0 119,66.7 123,65.8 127,65.2 131,65.0 135,65.1 139,65.7 143,66.5 147,67.7 151,69.3 155,71.1 159,73.3 163,75.7 167,78.4 171,81.3 175,84.4 179,87.7 183,91.1 187,94.6 191,98.1 195,101.7 199,105.3 203,108.9 207,112.3 211,115.7 215,118.9 219,121.9 223,124.7 227,127.3 231,129.7 235,131.7 239,133.4 243,134.8 247,135.9 251,136.6 255,137.0 259,137.0 263,136.6 267,135.9 271,134.8 275,133.4 279,131.7 283,129.7 287,127.4 291,124.8 295,122.0 299,118.9 303,115.7 307,112.4 311,108.9 315,105.4 319,101.8 323,98.2 327,94.6 331,91.1 335,87.7 339,84.4 343,81.3 347,78.4" fill="none" stroke="#78b9ff" opacity="0.9199999999999999" stroke-width="1.6"/></g></svg><small>Algorithms · Visualization</small><h3>Atlas 50</h3><p>Experiment with 50 algorithms in a browser, from clustering to CPU scheduling. Edit the inputs, inspect the plots and export JSON.</p><div class="routes"><a href="https://ahmadmuntaja975-ops.github.io/Atlas-50/" target="_blank" rel="noopener noreferrer">Open site ↗</a><a href="https://github.com/ahmadmuntaja975-ops/Atlas-50" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article></div><div class="shelf"><div><small>CODE COLLECTION</small><h3>Project directory</h3><p>Browse 12 larger projects and 50 standalone Python tools.</p></div><a href="https://github.com/ahmadmuntaja975-ops?tab=repositories" target="_blank" rel="noopener noreferrer">GitHub profile ↗</a></div>
+<div class="filters"><input type="search" id="find-project" aria-label="Search projects" placeholder="Search by name or topic"><select id="category" aria-label="Project category"><option value="">All categories</option><option>Web &amp; AI</option><option>Student tools</option><option>Machine learning</option><option>Data analysis</option><option>Developer tools</option><option>Math &amp; systems</option></select><button type="button" id="clear-projects">Clear</button></div>
+<output aria-live="polite" id="matches"></output><div id="library"><article class="entry" id="work-University-Campus-Analytic-Engine" data-search="university-campus-analytic-engine campus analytic engine manage courses, attendance, grades and fees in a c++ university records system. web &amp; ai" data-group="Web &amp; AI"><small>Web &amp; AI</small><h3>Campus Analytic Engine</h3><p>Manage courses, attendance, grades and fees in a C++ university records system.</p><div class="routes"><a href="https://github.com/ahmadmuntaja975-ops/University-Campus-Analytic-Engine" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article>
+<article class="entry" id="work-My-Portofolio" data-search="my-portofolio portfolio explore my ai and software projects, search the collection and inspect sample runs for the python tools. web &amp; ai" data-group="Web &amp; AI"><small>Web &amp; AI</small><h3>Portfolio</h3><p>Explore my AI and software projects, search the collection and inspect sample runs for the Python tools.</p><div class="routes"><a href="https://github.com/ahmadmuntaja975-ops/My-Portofolio" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article>
+<article class="entry" id="work-Advance-Weather-App" data-search="advance-weather-app skycast look up a city’s current weather, compare hourly conditions and plan around a five-day forecast. web &amp; ai" data-group="Web &amp; AI"><small>Web &amp; AI</small><h3>SkyCast</h3><p>Look up a city’s current weather, compare hourly conditions and plan around a five-day forecast.</p><div class="routes"><a href="https://ahmadmuntaja975-ops.github.io/Advance-Weather-App/" target="_blank" rel="noopener noreferrer">Open site ↗</a><a href="https://github.com/ahmadmuntaja975-ops/Advance-Weather-App" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article>
+<article class="entry" id="work-Nexus-Ai" data-search="nexus-ai nexus ai organize notes, private documents and ai conversations in a personal workspace with supabase authentication. web &amp; ai" data-group="Web &amp; AI"><small>Web &amp; AI</small><h3>Nexus AI</h3><p>Organize notes, private documents and AI conversations in a personal workspace with Supabase authentication.</p><div class="routes"><a href="https://ahmadmuntaja975-ops.github.io/Nexus-Ai/" target="_blank" rel="noopener noreferrer">Open site ↗</a><a href="https://github.com/ahmadmuntaja975-ops/Nexus-Ai" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article>
+<article class="entry" id="work-DocuMind-Ai" data-search="documind-ai documind ai ask questions about documents and trace answers to the source passages and page numbers. compare two ways of splitting the text. web &amp; ai" data-group="Web &amp; AI"><small>Web &amp; AI</small><h3>DocuMind AI</h3><p>Ask questions about documents and trace answers to the source passages and page numbers. Compare two ways of splitting the text.</p><div class="routes"><a href="https://ahmadmuntaja975-ops.github.io/DocuMind-Ai/" target="_blank" rel="noopener noreferrer">Open site ↗</a><a href="https://github.com/ahmadmuntaja975-ops/DocuMind-Ai" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article>
+<article class="entry" id="work-RAG-Insight" data-search="rag-insight rag insight run a 50-question benchmark to see how retrieval, answer keywords and citations perform across a document collection. web &amp; ai" data-group="Web &amp; AI"><small>Web &amp; AI</small><h3>RAG Insight</h3><p>Run a 50-question benchmark to see how retrieval, answer keywords and citations perform across a document collection.</p><div class="routes"><a href="https://ahmadmuntaja975-ops.github.io/RAG-Insight/" target="_blank" rel="noopener noreferrer">Open site ↗</a><a href="https://github.com/ahmadmuntaja975-ops/RAG-Insight" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article>
+<article class="entry" id="work-DeepTrace-AI-v2" data-search="deeptrace-ai-v2 deeptrace ai v2 inspect images and sampled video frames with face landmarks, frequency analysis and synthetic media scores. scores are experimental signals, not proof of manipulation. web &amp; ai" data-group="Web &amp; AI"><small>Web &amp; AI</small><h3>DeepTrace AI v2</h3><p>Inspect images and sampled video frames with face landmarks, frequency analysis and synthetic media scores. Scores are experimental signals, not proof of manipulation.</p><div class="routes"><a href="https://ahmadmuntaja975-ops.github.io/DeepTrace-AI-v2/" target="_blank" rel="noopener noreferrer">Open site ↗</a><a href="https://github.com/ahmadmuntaja975-ops/DeepTrace-AI-v2" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article>
+<article class="entry" id="work-TokenLab-V2" data-search="tokenlab-v2 tokenlab v2 explore token usage in a historical dashboard and run a separate reproducible ollama benchmark on synthetic inputs. web &amp; ai" data-group="Web &amp; AI"><small>Web &amp; AI</small><h3>TokenLab v2</h3><p>Explore token usage in a historical dashboard and run a separate reproducible Ollama benchmark on synthetic inputs.</p><div class="routes"><a href="https://ahmadmuntaja975-ops.github.io/TokenLab-V2/" target="_blank" rel="noopener noreferrer">Open site ↗</a><a href="https://github.com/ahmadmuntaja975-ops/TokenLab-V2" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article>
+<article class="entry" id="work-DeepTrace-AI" data-search="deeptrace-ai deeptrace ai upload an image or video to inspect sampled frames and model predictions in a browser-based media forensics prototype. web &amp; ai" data-group="Web &amp; AI"><small>Web &amp; AI</small><h3>DeepTrace AI</h3><p>Upload an image or video to inspect sampled frames and model predictions in a browser-based media forensics prototype.</p><div class="routes"><a href="https://ahmadmuntaja975-ops.github.io/DeepTrace-AI/" target="_blank" rel="noopener noreferrer">Open site ↗</a><a href="https://github.com/ahmadmuntaja975-ops/DeepTrace-AI" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article>
+<article class="entry" id="work-Raabta" data-search="raabta raabta route roman urdu support messages by confidence. on 84 held-out texts, 38 were routed automatically, 33 of those correctly. the other 46 went to human review. web &amp; ai" data-group="Web &amp; AI"><small>Web &amp; AI</small><h3>Raabta</h3><p>Route Roman Urdu support messages by confidence. On 84 held-out texts, 38 were routed automatically, 33 of those correctly. The other 46 went to human review.</p><div class="routes"><a href="https://ahmadmuntaja975-ops.github.io/Raabta/" target="_blank" rel="noopener noreferrer">Open site ↗</a><a href="https://github.com/ahmadmuntaja975-ops/Raabta" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article>
+<article class="entry" id="work-resume-matcher-ai" data-search="resume-matcher-ai resume matcher ai generate fictional candidate and job records, verify checksums and run python tests for a reproducible resume-matching dataset. web &amp; ai" data-group="Web &amp; AI"><small>Web &amp; AI</small><h3>Resume Matcher AI</h3><p>Generate fictional candidate and job records, verify checksums and run Python tests for a reproducible resume-matching dataset.</p><div class="routes"><a href="https://github.com/ahmadmuntaja975-ops/resume-matcher-ai" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article>
+<article class="entry" id="work-Atlas-50" data-search="atlas-50 atlas 50 experiment with 50 algorithms in a browser, from clustering to cpu scheduling. edit the inputs, inspect the plots and export json. web &amp; ai" data-group="Web &amp; AI"><small>Web &amp; AI</small><h3>Atlas 50</h3><p>Experiment with 50 algorithms in a browser, from clustering to CPU scheduling. Edit the inputs, inspect the plots and export JSON.</p><div class="routes"><a href="https://ahmadmuntaja975-ops.github.io/Atlas-50/" target="_blank" rel="noopener noreferrer">Open site ↗</a><a href="https://github.com/ahmadmuntaja975-ops/Atlas-50" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article>
+<article class="entry" id="work-GradeCompass" data-search="gradecompass gradecompass plan the average mark needed on remaining coursework to reach a target grade. student tools python" data-group="Student tools"><small>Student tools</small><h3>GradeCompass</h3><p>Plan the average mark needed on remaining coursework to reach a target grade.</p><details><summary>Sample run</summary><h4>Input</h4><pre>{
+  &quot;completed&quot;: [
+    [
+      20,
+      80
+    ],
+    [
+      30,
+      90
+    ]
+  ],
+  &quot;target&quot;: 85
+}</pre><h4>Output</h4><pre>{
+  &quot;earned&quot;: 43.0,
+  &quot;remaining&quot;: 50,
+  &quot;required&quot;: 84.0,
+  &quot;attainable&quot;: true,
+  &quot;maximum&quot;: 93.0
+}</pre></details><div class="routes"><a href="https://github.com/ahmadmuntaja975-ops/GradeCompass" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article>
+<article class="entry" id="work-SectionWeaver" data-search="sectionweaver sectionweaver enumerate clash-free university timetables and rank them by idle time. student tools python" data-group="Student tools"><small>Student tools</small><h3>SectionWeaver</h3><p>Enumerate clash-free university timetables and rank them by idle time.</p><details><summary>Sample run</summary><h4>Input</h4><pre>{
+  &quot;courses&quot;: {
+    &quot;OOP&quot;: {
+      &quot;A&quot;: [
+        [
+          &quot;Mon&quot;,
+          540,
+          630
+        ]
+      ],
+      &quot;B&quot;: [
+        [
+          &quot;Wed&quot;,
+          630,
+          720
+        ]
+      ]
+    },
+    &quot;COAL&quot;: {
+      &quot;C&quot;: [
+        [
+          &quot;Mon&quot;,
+          600,
+          690
+        ]
+      ]
+    }
+  }
+}</pre><h4>Output</h4><pre>[
+  {
+    &quot;sections&quot;: {
+      &quot;OOP&quot;: &quot;B&quot;,
+      &quot;COAL&quot;: &quot;C&quot;
+    },
+    &quot;idle&quot;: 0,
+    &quot;meetings&quot;: [
+      [
+        &quot;Mon&quot;,
+        600,
+        690
+      ],
+      [
+        &quot;Wed&quot;,
+        630,
+        720
+      ]
+    ]
+  }
+]</pre></details><div class="routes"><a href="https://github.com/ahmadmuntaja975-ops/SectionWeaver" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article>
+<article class="entry" id="work-RecallPilot" data-search="recallpilot recallpilot build an adaptive flashcard review calendar from recall scores. student tools python" data-group="Student tools"><small>Student tools</small><h3>RecallPilot</h3><p>Build an adaptive flashcard review calendar from recall scores.</p><details><summary>Sample run</summary><h4>Input</h4><pre>{
+  &quot;today&quot;: &quot;2026-12-17&quot;,
+  &quot;history&quot;: {
+    &quot;vectors&quot;: [
+      5,
+      4,
+      4
+    ],
+    &quot;pointers&quot;: [
+      4,
+      1
+    ]
+  }
+}</pre><h4>Output</h4><pre>{
+  &quot;vectors&quot;: {
+    &quot;days&quot;: 16,
+    &quot;due&quot;: &quot;2027-01-02&quot;,
+    &quot;ease&quot;: 2.6
+  },
+  &quot;pointers&quot;: {
+    &quot;days&quot;: 1,
+    &quot;due&quot;: &quot;2026-12-18&quot;,
+    &quot;ease&quot;: 1.96
+  }
+}</pre></details><div class="routes"><a href="https://github.com/ahmadmuntaja975-ops/RecallPilot" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article>
+<article class="entry" id="work-AttendanceBuffer" data-search="attendancebuffer attendancebuffer calculate attendance headroom and recovery scenarios for each course. student tools python" data-group="Student tools"><small>Student tools</small><h3>AttendanceBuffer</h3><p>Calculate attendance headroom and recovery scenarios for each course.</p><details><summary>Sample run</summary><h4>Input</h4><pre>{
+  &quot;courses&quot;: {
+    &quot;AI&quot;: [
+      7,
+      10
+    ],
+    &quot;Math&quot;: [
+      9,
+      10
+    ]
+  },
+  &quot;threshold&quot;: 75
+}</pre><h4>Output</h4><pre>{
+  &quot;AI&quot;: {
+    &quot;percent&quot;: 70.0,
+    &quot;must_attend&quot;: 2,
+    &quot;can_miss&quot;: 0
+  },
+  &quot;Math&quot;: {
+    &quot;percent&quot;: 90.0,
+    &quot;must_attend&quot;: 0,
+    &quot;can_miss&quot;: 2
+  }
+}</pre></details><div class="routes"><a href="https://github.com/ahmadmuntaja975-ops/AttendanceBuffer" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article>
+<article class="entry" id="work-ExamSprint" data-search="examsprint examsprint distribute integer study sessions by topic priority using largest remainders. student tools python" data-group="Student tools"><small>Student tools</small><h3>ExamSprint</h3><p>Distribute integer study sessions by topic priority using largest remainders.</p><details><summary>Sample run</summary><h4>Input</h4><pre>{
+  &quot;weights&quot;: {
+    &quot;COAL&quot;: 5,
+    &quot;OOP&quot;: 3,
+    &quot;Stats&quot;: 2
+  },
+  &quot;sessions&quot;: 7
+}</pre><h4>Output</h4><pre>{
+  &quot;COAL&quot;: 4,
+  &quot;OOP&quot;: 2,
+  &quot;Stats&quot;: 1
+}</pre></details><div class="routes"><a href="https://github.com/ahmadmuntaja975-ops/ExamSprint" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article>
+<article class="entry" id="work-RubricSignal" data-search="rubricsignal rubricsignal measure agreement between two graders with cohen’s kappa and a disagreement log. student tools python" data-group="Student tools"><small>Student tools</small><h3>RubricSignal</h3><p>Measure agreement between two graders with Cohen’s kappa and a disagreement log.</p><details><summary>Sample run</summary><h4>Input</h4><pre>{
+  &quot;ratings&quot;: [
+    [
+      &quot;A&quot;,
+      &quot;A&quot;
+    ],
+    [
+      &quot;B&quot;,
+      &quot;A&quot;
+    ],
+    [
+      &quot;B&quot;,
+      &quot;B&quot;
+    ],
+    [
+      &quot;A&quot;,
+      &quot;B&quot;
+    ]
+  ]
+}</pre><h4>Output</h4><pre>{
+  &quot;agreement&quot;: 0.5,
+  &quot;expected&quot;: 0.5,
+  &quot;disagreements&quot;: [
+    1,
+    3
+  ],
+  &quot;kappa&quot;: 0.0
+}</pre></details><div class="routes"><a href="https://github.com/ahmadmuntaja975-ops/RubricSignal" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article>
+<article class="entry" id="work-PeerCircle" data-search="peercircle peercircle generate round-robin peer review pairs with byes for odd class sizes. student tools python" data-group="Student tools"><small>Student tools</small><h3>PeerCircle</h3><p>Generate round-robin peer review pairs with byes for odd class sizes.</p><details><summary>Sample run</summary><h4>Input</h4><pre>{
+  &quot;students&quot;: [
+    &quot;A&quot;,
+    &quot;B&quot;,
+    &quot;C&quot;,
+    &quot;D&quot;,
+    &quot;E&quot;
+  ]
+}</pre><h4>Output</h4><pre>[
+  {
+    &quot;pairs&quot;: [
+      [
+        &quot;B&quot;,
+        &quot;E&quot;
+      ],
+      [
+        &quot;C&quot;,
+        &quot;D&quot;
+      ]
+    ],
+    &quot;bye&quot;: &quot;A&quot;
+  },
+  {
+    &quot;pairs&quot;: [
+      [
+        &quot;A&quot;,
+        &quot;E&quot;
+      ],
+      [
+        &quot;B&quot;,
+        &quot;C&quot;
+      ]
+    ],
+    &quot;bye&quot;: &quot;D&quot;
+  },
+  {
+    &quot;pairs&quot;: [
+      [
+        &quot;A&quot;,
+        &quot;D&quot;
+      ],
+      [
+        &quot;E&quot;,
+        &quot;C&quot;
+      ]
+    ],
+    &quot;bye&quot;: &quot;B&quot;
+  },
+  {
+    &quot;pairs&quot;: [
+      [
+        &quot;A&quot;,
+        &quot;C&quot;
+      ],
+      [
+        &quot;D&quot;,
+        &quot;B&quot;
+      ]
+    ],
+    &quot;bye&quot;: &quot;E&quot;
+  },
+  {
+    &quot;pairs&quot;: [
+      [
+        &quot;A&quot;,
+        &quot;B&quot;
+      ],
+      [
+        &quot;D&quot;,
+        &quot;E&quot;
+      ]
+    ],
+    &quot;bye&quot;: &quot;C&quot;
+  }
+]</pre></details><div class="routes"><a href="https://github.com/ahmadmuntaja975-ops/PeerCircle" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article>
+<article class="entry" id="work-TranscriptPulse" data-search="transcriptpulse transcriptpulse compute credit-weighted semester and cumulative gpas after course retakes. student tools python" data-group="Student tools"><small>Student tools</small><h3>TranscriptPulse</h3><p>Compute credit-weighted semester and cumulative GPAs after course retakes.</p><details><summary>Sample run</summary><h4>Input</h4><pre>{
+  &quot;semesters&quot;: [
+    [
+      [
+        &quot;AI&quot;,
+        3,
+        2
+      ],
+      [
+        &quot;Lab&quot;,
+        1,
+        4
+      ]
+    ],
+    [
+      [
+        &quot;AI&quot;,
+        3,
+        4
+      ]
+    ]
+  ]
+}</pre><h4>Output</h4><pre>[
+  {
+    &quot;gpa&quot;: 2.5,
+    &quot;cumulative&quot;: 2.5
+  },
+  {
+    &quot;gpa&quot;: 4.0,
+    &quot;cumulative&quot;: 4.0
+  }
+]</pre></details><div class="routes"><a href="https://github.com/ahmadmuntaja975-ops/TranscriptPulse" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article>
+<article class="entry" id="work-FocusLedger" data-search="focusledger focusledger merge overlapping study intervals and identify the longest uninterrupted break. student tools python" data-group="Student tools"><small>Student tools</small><h3>FocusLedger</h3><p>Merge overlapping study intervals and identify the longest uninterrupted break.</p><details><summary>Sample run</summary><h4>Input</h4><pre>{
+  &quot;window&quot;: [
+    480,
+    900
+  ],
+  &quot;sessions&quot;: [
+    [
+      500,
+      560
+    ],
+    [
+      540,
+      600
+    ],
+    [
+      720,
+      850
+    ]
+  ]
+}</pre><h4>Output</h4><pre>{
+  &quot;merged&quot;: [
+    [
+      500,
+      600
+    ],
+    [
+      720,
+      850
+    ]
+  ],
+  &quot;focused&quot;: 230,
+  &quot;longest_break&quot;: [
+    600,
+    720
+  ]
+}</pre></details><div class="routes"><a href="https://github.com/ahmadmuntaja975-ops/FocusLedger" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article>
+<article class="entry" id="work-QuestionForge" data-search="questionforge questionforge assemble a reproducible quiz with difficulty quotas and a separate answer key. student tools python" data-group="Student tools"><small>Student tools</small><h3>QuestionForge</h3><p>Assemble a reproducible quiz with difficulty quotas and a separate answer key.</p><details><summary>Sample run</summary><h4>Input</h4><pre>{
+  &quot;seed&quot;: 42,
+  &quot;quota&quot;: {
+    &quot;easy&quot;: 1,
+    &quot;hard&quot;: 1
+  },
+  &quot;bank&quot;: [
+    [
+      &quot;easy&quot;,
+      &quot;2 + 2&quot;,
+      &quot;4&quot;
+    ],
+    [
+      &quot;hard&quot;,
+      &quot;Binary 1011 in decimal&quot;,
+      &quot;11&quot;
+    ],
+    [
+      &quot;easy&quot;,
+      &quot;5 squared&quot;,
+      &quot;25&quot;
+    ]
+  ]
+}</pre><h4>Output</h4><pre>{
+  &quot;questions&quot;: [
+    &quot;2 + 2&quot;,
+    &quot;Binary 1011 in decimal&quot;
+  ],
+  &quot;key&quot;: [
+    &quot;4&quot;,
+    &quot;11&quot;
+  ]
+}</pre></details><div class="routes"><a href="https://github.com/ahmadmuntaja975-ops/QuestionForge" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article>
+<article class="entry" id="work-CalibrationAtlas" data-search="calibrationatlas calibrationatlas measure classifier calibration by confidence bin. machine learning python" data-group="Machine learning"><small>Machine learning</small><h3>CalibrationAtlas</h3><p>Measure classifier calibration by confidence bin.</p><details><summary>Sample run</summary><h4>Input</h4><pre>{
+  &quot;rows&quot;: [
+    [
+      0.25,
+      0
+    ],
+    [
+      0.75,
+      1
+    ]
+  ],
+  &quot;bins&quot;: 2
+}</pre><h4>Output</h4><pre>{
+  &quot;ece&quot;: 0.25,
+  &quot;bins&quot;: [
+    {
+      &quot;bin&quot;: 0,
+      &quot;size&quot;: 1,
+      &quot;expected&quot;: 0.25,
+      &quot;actual&quot;: 0.0
+    },
+    {
+      &quot;bin&quot;: 1,
+      &quot;size&quot;: 1,
+      &quot;expected&quot;: 0.75,
+      &quot;actual&quot;: 1.0
+    }
+  ]
+}</pre></details><div class="routes"><a href="https://github.com/ahmadmuntaja975-ops/My-Portofolio/tree/project/CalibrationAtlas" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article>
+<article class="entry" id="work-DriftGauge" data-search="driftgauge driftgauge detect categorical dataset drift with jensen-shannon divergence. machine learning python" data-group="Machine learning"><small>Machine learning</small><h3>DriftGauge</h3><p>Detect categorical dataset drift with Jensen-Shannon divergence.</p><details><summary>Sample run</summary><h4>Input</h4><pre>{
+  &quot;baseline&quot;: [
+    &quot;cat&quot;,
+    &quot;cat&quot;
+  ],
+  &quot;current&quot;: [
+    &quot;dog&quot;,
+    &quot;dog&quot;
+  ]
+}</pre><h4>Output</h4><pre>{
+  &quot;bits&quot;: 1.0,
+  &quot;categories&quot;: {
+    &quot;cat&quot;: {
+      &quot;delta&quot;: -1.0,
+      &quot;contribution&quot;: 0.5
+    },
+    &quot;dog&quot;: {
+      &quot;delta&quot;: 1.0,
+      &quot;contribution&quot;: 0.5
+    }
+  }
+}</pre></details><div class="routes"><a href="https://github.com/ahmadmuntaja975-ops/My-Portofolio/tree/project/DriftGauge" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article>
+<article class="entry" id="work-LabelMatrix" data-search="labelmatrix labelmatrix evaluate multi-class predictions with per-class f1 scores. machine learning python" data-group="Machine learning"><small>Machine learning</small><h3>LabelMatrix</h3><p>Evaluate multi-class predictions with per-class F1 scores.</p><details><summary>Sample run</summary><h4>Input</h4><pre>{
+  &quot;pairs&quot;: [
+    [
+      &quot;cat&quot;,
+      &quot;cat&quot;
+    ],
+    [
+      &quot;cat&quot;,
+      &quot;dog&quot;
+    ],
+    [
+      &quot;dog&quot;,
+      &quot;dog&quot;
+    ]
+  ]
+}</pre><h4>Output</h4><pre>{
+  &quot;labels&quot;: {
+    &quot;cat&quot;: {
+      &quot;precision&quot;: 1.0,
+      &quot;recall&quot;: 0.5,
+      &quot;f1&quot;: 0.6666666666666666,
+      &quot;support&quot;: 2
+    },
+    &quot;dog&quot;: {
+      &quot;precision&quot;: 0.5,
+      &quot;recall&quot;: 1.0,
+      &quot;f1&quot;: 0.6666666666666666,
+      &quot;support&quot;: 1
+    }
+  },
+  &quot;macro_f1&quot;: 0.6666666666666666
+}</pre></details><div class="routes"><a href="https://github.com/ahmadmuntaja975-ops/My-Portofolio/tree/project/LabelMatrix" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article>
+<article class="entry" id="work-SplitGuard" data-search="splitguard splitguard find group leakage across training and test partitions. machine learning python" data-group="Machine learning"><small>Machine learning</small><h3>SplitGuard</h3><p>Find group leakage across training and test partitions.</p><details><summary>Sample run</summary><h4>Input</h4><pre>{
+  &quot;splits&quot;: {
+    &quot;train&quot;: [
+      &quot;p1&quot;,
+      &quot;p2&quot;,
+      &quot;p2&quot;
+    ],
+    &quot;test&quot;: [
+      &quot;p2&quot;,
+      &quot;p3&quot;
+    ],
+    &quot;validation&quot;: [
+      &quot;p4&quot;
+    ]
+  }
+}</pre><h4>Output</h4><pre>{
+  &quot;leaks&quot;: {
+    &quot;p2&quot;: [
+      &quot;test&quot;,
+      &quot;train&quot;
+    ]
+  },
+  &quot;unique_groups&quot;: 4,
+  &quot;clean&quot;: false,
+  &quot;affected_fraction&quot;: 0.25
+}</pre></details><div class="routes"><a href="https://github.com/ahmadmuntaja975-ops/My-Portofolio/tree/project/SplitGuard" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article>
+<article class="entry" id="work-ThresholdCraft" data-search="thresholdcraft thresholdcraft select a binary classification threshold using asymmetric error costs. machine learning python" data-group="Machine learning"><small>Machine learning</small><h3>ThresholdCraft</h3><p>Select a binary classification threshold using asymmetric error costs.</p><details><summary>Sample run</summary><h4>Input</h4><pre>{
+  &quot;rows&quot;: [
+    [
+      0.2,
+      0
+    ],
+    [
+      0.4,
+      1
+    ],
+    [
+      0.7,
+      0
+    ],
+    [
+      0.9,
+      1
+    ]
+  ],
+  &quot;fp&quot;: 1,
+  &quot;fn&quot;: 5
+}</pre><h4>Output</h4><pre>{
+  &quot;best&quot;: {
+    &quot;cutoff&quot;: 0.4,
+    &quot;cost&quot;: 1
+  },
+  &quot;curve&quot;: [
+    {
+      &quot;cutoff&quot;: null,
+      &quot;cost&quot;: 10
+    },
+    {
+      &quot;cutoff&quot;: 0.9,
+      &quot;cost&quot;: 5
+    },
+    {
+      &quot;cutoff&quot;: 0.7,
+      &quot;cost&quot;: 6
+    },
+    {
+      &quot;cutoff&quot;: 0.4,
+      &quot;cost&quot;: 1
+    },
+    {
+      &quot;cutoff&quot;: 0.2,
+      &quot;cost&quot;: 2
+    }
+  ]
+}</pre></details><div class="routes"><a href="https://github.com/ahmadmuntaja975-ops/My-Portofolio/tree/project/ThresholdCraft" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article>
+<article class="entry" id="work-VectorBlend" data-search="vectorblend vectorblend fuse ranked search results with reciprocal rank fusion. machine learning python" data-group="Machine learning"><small>Machine learning</small><h3>VectorBlend</h3><p>Fuse ranked search results with reciprocal rank fusion.</p><details><summary>Sample run</summary><h4>Input</h4><pre>{
+  &quot;rankings&quot;: [
+    [
+      &quot;a&quot;,
+      &quot;b&quot;,
+      &quot;c&quot;
+    ],
+    [
+      &quot;b&quot;,
+      &quot;d&quot;
+    ]
+  ],
+  &quot;k&quot;: 60
+}</pre><h4>Output</h4><pre>[
+  {
+    &quot;document&quot;: &quot;b&quot;,
+    &quot;score&quot;: 0.03252247488101534,
+    &quot;sources&quot;: 2
+  },
+  {
+    &quot;document&quot;: &quot;a&quot;,
+    &quot;score&quot;: 0.01639344262295082,
+    &quot;sources&quot;: 1
+  },
+  {
+    &quot;document&quot;: &quot;d&quot;,
+    &quot;score&quot;: 0.016129032258064516,
+    &quot;sources&quot;: 1
+  },
+  {
+    &quot;document&quot;: &quot;c&quot;,
+    &quot;score&quot;: 0.015873015873015872,
+    &quot;sources&quot;: 1
+  }
+]</pre></details><div class="routes"><a href="https://github.com/ahmadmuntaja975-ops/My-Portofolio/tree/project/VectorBlend" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article>
+<article class="entry" id="work-PromptBudget" data-search="promptbudget promptbudget plan context packing for a language model with a reserved generation allowance. machine learning python" data-group="Machine learning"><small>Machine learning</small><h3>PromptBudget</h3><p>Plan context packing for a language model with a reserved generation allowance.</p><details><summary>Sample run</summary><h4>Input</h4><pre>{
+  &quot;limit&quot;: 100,
+  &quot;prompt&quot;: 20,
+  &quot;reserve&quot;: 30,
+  &quot;passages&quot;: [
+    [
+      &quot;A&quot;,
+      30,
+      9
+    ],
+    [
+      &quot;B&quot;,
+      40,
+      8
+    ],
+    [
+      &quot;C&quot;,
+      20,
+      4
+    ]
+  ]
+}</pre><h4>Output</h4><pre>{
+  &quot;selected&quot;: [
+    &quot;A&quot;,
+    &quot;C&quot;
+  ],
+  &quot;skipped&quot;: [
+    &quot;B&quot;
+  ],
+  &quot;unused&quot;: 0
+}</pre></details><div class="routes"><a href="https://github.com/ahmadmuntaja975-ops/My-Portofolio/tree/project/PromptBudget" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article>
+<article class="entry" id="work-BeamNotebook" data-search="beamnotebook beamnotebook trace beam search through a token transition graph. machine learning python" data-group="Machine learning"><small>Machine learning</small><h3>BeamNotebook</h3><p>Trace beam search through a token transition graph.</p><details><summary>Sample run</summary><h4>Input</h4><pre>{
+  &quot;graph&quot;: {
+    &quot;START&quot;: {
+      &quot;A&quot;: 0.6,
+      &quot;B&quot;: 0.4
+    },
+    &quot;A&quot;: {
+      &quot;END&quot;: 0.5,
+      &quot;C&quot;: 0.5
+    },
+    &quot;B&quot;: {
+      &quot;END&quot;: 1
+    }
+  },
+  &quot;width&quot;: 2,
+  &quot;steps&quot;: 2
+}</pre><h4>Output</h4><pre>{
+  &quot;best&quot;: [
+    &quot;START&quot;,
+    &quot;B&quot;,
+    &quot;END&quot;
+  ],
+  &quot;history&quot;: [
+    [
+      [
+        -0.5108256237659907,
+        [
+          &quot;START&quot;,
+          &quot;A&quot;
+        ]
+      ],
+      [
+        -0.916290731874155,
+        [
+          &quot;START&quot;,
+          &quot;B&quot;
+        ]
+      ]
+    ],
+    [
+      [
+        -0.916290731874155,
+        [
+          &quot;START&quot;,
+          &quot;B&quot;,
+          &quot;END&quot;
+        ]
+      ],
+      [
+        -1.203972804325936,
+        [
+          &quot;START&quot;,
+          &quot;A&quot;,
+          &quot;END&quot;
+        ]
+      ]
+    ]
+  ]
+}</pre></details><div class="routes"><a href="https://github.com/ahmadmuntaja975-ops/My-Portofolio/tree/project/BeamNotebook" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article>
+<article class="entry" id="work-StrataFold" data-search="stratafold stratafold generate reproducible stratified cross-validation indices. machine learning python" data-group="Machine learning"><small>Machine learning</small><h3>StrataFold</h3><p>Generate reproducible stratified cross-validation indices.</p><details><summary>Sample run</summary><h4>Input</h4><pre>{
+  &quot;labels&quot;: [
+    &quot;x&quot;,
+    &quot;x&quot;,
+    &quot;x&quot;,
+    &quot;y&quot;,
+    &quot;y&quot;,
+    &quot;y&quot;
+  ],
+  &quot;folds&quot;: 3,
+  &quot;seed&quot;: 7
+}</pre><h4>Output</h4><pre>[
+  {
+    &quot;test&quot;: [
+      2,
+      5
+    ],
+    &quot;train&quot;: [
+      0,
+      1,
+      3,
+      4
+    ]
+  },
+  {
+    &quot;test&quot;: [
+      0,
+      3
+    ],
+    &quot;train&quot;: [
+      1,
+      2,
+      4,
+      5
+    ]
+  },
+  {
+    &quot;test&quot;: [
+      1,
+      4
+    ],
+    &quot;train&quot;: [
+      0,
+      2,
+      3,
+      5
+    ]
+  }
+]</pre></details><div class="routes"><a href="https://github.com/ahmadmuntaja975-ops/My-Portofolio/tree/project/StrataFold" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article>
+<article class="entry" id="work-PerceptronPad" data-search="perceptronpad perceptronpad train a linear perceptron and inspect convergence by epoch. machine learning python" data-group="Machine learning"><small>Machine learning</small><h3>PerceptronPad</h3><p>Train a linear perceptron and inspect convergence by epoch.</p><details><summary>Sample run</summary><h4>Input</h4><pre>{
+  &quot;rows&quot;: [
+    [
+      [
+        -2
+      ],
+      -1
+    ],
+    [
+      [
+        1
+      ],
+      1
+    ],
+    [
+      [
+        2
+      ],
+      1
+    ]
+  ],
+  &quot;epochs&quot;: 10
+}</pre><h4>Output</h4><pre>{
+  &quot;weights&quot;: [
+    2
+  ],
+  &quot;bias&quot;: -1,
+  &quot;errors&quot;: [
+    1,
+    0
+  ],
+  &quot;converged&quot;: true
+}</pre></details><div class="routes"><a href="https://github.com/ahmadmuntaja975-ops/My-Portofolio/tree/project/PerceptronPad" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article>
+<article class="entry" id="work-SchemaPulse" data-search="schemapulse schemapulse infer a tabular schema and flag mixed types or missing fields. data analysis python" data-group="Data analysis"><small>Data analysis</small><h3>SchemaPulse</h3><p>Infer a tabular schema and flag mixed types or missing fields.</p><details><summary>Sample run</summary><h4>Input</h4><pre>{
+  &quot;rows&quot;: [
+    {
+      &quot;id&quot;: 1,
+      &quot;city&quot;: &quot;Lahore&quot;
+    },
+    {
+      &quot;id&quot;: &quot;2&quot;
+    }
+  ]
+}</pre><h4>Output</h4><pre>{
+  &quot;city&quot;: {
+    &quot;types&quot;: {
+      &quot;str&quot;: 1
+    },
+    &quot;mixed&quot;: false,
+    &quot;missing&quot;: 1
+  },
+  &quot;id&quot;: {
+    &quot;types&quot;: {
+      &quot;int&quot;: 1,
+      &quot;str&quot;: 1
+    },
+    &quot;mixed&quot;: true,
+    &quot;missing&quot;: 0
+  }
+}</pre></details><div class="routes"><a href="https://github.com/ahmadmuntaja975-ops/My-Portofolio/tree/project/SchemaPulse" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article>
+<article class="entry" id="work-JsonTrail" data-search="jsontrail jsontrail produce a recursive change log between two json documents. data analysis python" data-group="Data analysis"><small>Data analysis</small><h3>JsonTrail</h3><p>Produce a recursive change log between two JSON documents.</p><details><summary>Sample run</summary><h4>Input</h4><pre>{
+  &quot;before&quot;: {
+    &quot;a/b&quot;: [
+      1,
+      2
+    ],
+    &quot;old&quot;: 4
+  },
+  &quot;after&quot;: {
+    &quot;a/b&quot;: [
+      1,
+      9
+    ],
+    &quot;new&quot;: 5
+  }
+}</pre><h4>Output</h4><pre>[
+  {
+    &quot;path&quot;: &quot;/a~1b/1&quot;,
+    &quot;before&quot;: 2,
+    &quot;after&quot;: 9
+  },
+  {
+    &quot;path&quot;: &quot;/new&quot;,
+    &quot;added&quot;: 5
+  },
+  {
+    &quot;path&quot;: &quot;/old&quot;,
+    &quot;removed&quot;: 4
+  }
+]</pre></details><div class="routes"><a href="https://github.com/ahmadmuntaja975-ops/My-Portofolio/tree/project/JsonTrail" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article>
+<article class="entry" id="work-PivotMint" data-search="pivotmint pivotmint aggregate records into a two-dimensional pivot table with row totals. data analysis python" data-group="Data analysis"><small>Data analysis</small><h3>PivotMint</h3><p>Aggregate records into a two-dimensional pivot table with row totals.</p><details><summary>Sample run</summary><h4>Input</h4><pre>{
+  &quot;records&quot;: [
+    [
+      &quot;Mon&quot;,
+      &quot;A&quot;,
+      2
+    ],
+    [
+      &quot;Mon&quot;,
+      &quot;A&quot;,
+      5
+    ],
+    [
+      &quot;Tue&quot;,
+      &quot;B&quot;,
+      4
+    ]
+  ]
+}</pre><h4>Output</h4><pre>{
+  &quot;rows&quot;: [
+    &quot;Mon&quot;,
+    &quot;Tue&quot;
+  ],
+  &quot;columns&quot;: [
+    &quot;A&quot;,
+    &quot;B&quot;
+  ],
+  &quot;matrix&quot;: [
+    [
+      7,
+      0
+    ],
+    [
+      0,
+      4
+    ]
+  ],
+  &quot;totals&quot;: [
+    7,
+    4
+  ]
+}</pre></details><div class="routes"><a href="https://github.com/ahmadmuntaja975-ops/My-Portofolio/tree/project/PivotMint" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article>
+<article class="entry" id="work-GapMender" data-search="gapmender gapmender interpolate missing time series readings while retaining an imputation log. data analysis python" data-group="Data analysis"><small>Data analysis</small><h3>GapMender</h3><p>Interpolate missing time series readings while retaining an imputation log.</p><details><summary>Sample run</summary><h4>Input</h4><pre>{
+  &quot;samples&quot;: [
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      null
+    ],
+    [
+      3,
+      8
+    ],
+    [
+      5,
+      null
+    ]
+  ]
+}</pre><h4>Output</h4><pre>{
+  &quot;values&quot;: [
+    2,
+    4.0,
+    8,
+    8
+  ],
+  &quot;imputed_at&quot;: [
+    1,
+    5
+  ]
+}</pre></details><div class="routes"><a href="https://github.com/ahmadmuntaja975-ops/My-Portofolio/tree/project/GapMender" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article>
+<article class="entry" id="work-CohortGrid" data-search="cohortgrid cohortgrid compute user retention relative to each user’s first active period. data analysis python" data-group="Data analysis"><small>Data analysis</small><h3>CohortGrid</h3><p>Compute user retention relative to each user’s first active period.</p><details><summary>Sample run</summary><h4>Input</h4><pre>{
+  &quot;events&quot;: [
+    [
+      &quot;a&quot;,
+      1
+    ],
+    [
+      &quot;a&quot;,
+      2
+    ],
+    [
+      &quot;b&quot;,
+      1
+    ],
+    [
+      &quot;c&quot;,
+      2
+    ]
+  ]
+}</pre><h4>Output</h4><pre>{
+  &quot;1&quot;: [
+    1.0,
+    0.5
+  ],
+  &quot;2&quot;: [
+    1.0,
+    null
+  ]
+}</pre></details><div class="routes"><a href="https://github.com/ahmadmuntaja975-ops/My-Portofolio/tree/project/CohortGrid" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article>
+<article class="entry" id="work-FunnelTrace" data-search="funneltrace funneltrace measure ordered event conversion and identify the largest drop-off. data analysis python" data-group="Data analysis"><small>Data analysis</small><h3>FunnelTrace</h3><p>Measure ordered event conversion and identify the largest drop-off.</p><details><summary>Sample run</summary><h4>Input</h4><pre>{
+  &quot;steps&quot;: [
+    &quot;view&quot;,
+    &quot;cart&quot;,
+    &quot;buy&quot;
+  ],
+  &quot;sessions&quot;: [
+    [
+      &quot;view&quot;,
+      &quot;cart&quot;,
+      &quot;buy&quot;
+    ],
+    [
+      &quot;view&quot;,
+      &quot;buy&quot;
+    ],
+    [
+      &quot;view&quot;
+    ]
+  ]
+}</pre><h4>Output</h4><pre>{
+  &quot;counts&quot;: [
+    3,
+    1,
+    1
+  ],
+  &quot;lost&quot;: [
+    0,
+    2,
+    0
+  ],
+  &quot;largest_loss_at&quot;: &quot;cart&quot;
+}</pre></details><div class="routes"><a href="https://github.com/ahmadmuntaja975-ops/My-Portofolio/tree/project/FunnelTrace" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article>
+<article class="entry" id="work-StreamReservoir" data-search="streamreservoir streamreservoir sample a fixed number of records without replacement from an iterator. data analysis python" data-group="Data analysis"><small>Data analysis</small><h3>StreamReservoir</h3><p>Sample a fixed number of records without replacement from an iterator.</p><details><summary>Sample run</summary><h4>Input</h4><pre>{
+  &quot;records&quot;: [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  &quot;k&quot;: 3,
+  &quot;seed&quot;: 5
+}</pre><h4>Output</h4><pre>{
+  &quot;sample&quot;: [
+    8,
+    2,
+    5
+  ],
+  &quot;seen&quot;: 8
+}</pre></details><div class="routes"><a href="https://github.com/ahmadmuntaja975-ops/My-Portofolio/tree/project/StreamReservoir" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article>
+<article class="entry" id="work-RankBridge" data-search="rankbridge rankbridge calculate spearman correlation with average ranks for ties. data analysis python" data-group="Data analysis"><small>Data analysis</small><h3>RankBridge</h3><p>Calculate Spearman correlation with average ranks for ties.</p><details><summary>Sample run</summary><h4>Input</h4><pre>{
+  &quot;pairs&quot;: [
+    [
+      1,
+      9
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      3,
+      1
+    ]
+  ]
+}</pre><h4>Output</h4><pre>{
+  &quot;rho&quot;: -1.0,
+  &quot;first&quot;: [
+    1.0,
+    2.5,
+    2.5,
+    4.0
+  ],
+  &quot;second&quot;: [
+    4.0,
+    2.5,
+    2.5,
+    1.0
+  ]
+}</pre></details><div class="routes"><a href="https://github.com/ahmadmuntaja975-ops/My-Portofolio/tree/project/RankBridge" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article>
+<article class="entry" id="work-BalanceBench" data-search="balancebench balancebench rebalance labeled records through reproducible minority oversampling. data analysis python" data-group="Data analysis"><small>Data analysis</small><h3>BalanceBench</h3><p>Rebalance labeled records through reproducible minority oversampling.</p><details><summary>Sample run</summary><h4>Input</h4><pre>{
+  &quot;records&quot;: [
+    [
+      &quot;x&quot;,
+      1
+    ],
+    [
+      &quot;x&quot;,
+      2
+    ],
+    [
+      &quot;y&quot;,
+      3
+    ]
+  ],
+  &quot;seed&quot;: 3
+}</pre><h4>Output</h4><pre>{
+  &quot;added&quot;: 1,
+  &quot;records&quot;: [
+    [
+      &quot;x&quot;,
+      1
+    ],
+    [
+      &quot;y&quot;,
+      3
+    ],
+    [
+      &quot;y&quot;,
+      3
+    ],
+    [
+      &quot;x&quot;,
+      2
+    ]
+  ]
+}</pre></details><div class="routes"><a href="https://github.com/ahmadmuntaja975-ops/My-Portofolio/tree/project/BalanceBench" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article>
+<article class="entry" id="work-EventStitch" data-search="eventstitch eventstitch reconstruct user sessions from timestamped events with an inactivity cutoff. data analysis python" data-group="Data analysis"><small>Data analysis</small><h3>EventStitch</h3><p>Reconstruct user sessions from timestamped events with an inactivity cutoff.</p><details><summary>Sample run</summary><h4>Input</h4><pre>{
+  &quot;events&quot;: [
+    [
+      &quot;a&quot;,
+      60,
+      &quot;read&quot;
+    ],
+    [
+      &quot;a&quot;,
+      0,
+      &quot;open&quot;
+    ],
+    [
+      &quot;a&quot;,
+      900,
+      &quot;return&quot;
+    ]
+  ],
+  &quot;gap&quot;: 120
+}</pre><h4>Output</h4><pre>{
+  &quot;a&quot;: [
+    {
+      &quot;start&quot;: 0,
+      &quot;end&quot;: 60,
+      &quot;events&quot;: [
+        &quot;open&quot;,
+        &quot;read&quot;
+      ]
+    },
+    {
+      &quot;start&quot;: 900,
+      &quot;end&quot;: 900,
+      &quot;events&quot;: [
+        &quot;return&quot;
+      ]
+    }
+  ]
+}</pre></details><div class="routes"><a href="https://github.com/ahmadmuntaja975-ops/My-Portofolio/tree/project/EventStitch" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article>
+<article class="entry" id="work-ImportScope" data-search="importscope importscope extract python imports and aliases without executing the source. developer tools python" data-group="Developer tools"><small>Developer tools</small><h3>ImportScope</h3><p>Extract Python imports and aliases without executing the source.</p><details><summary>Sample run</summary><h4>Input</h4><pre>{
+  &quot;source&quot;: &quot;import os as system\nfrom math import sqrt as root&quot;
+}</pre><h4>Output</h4><pre>[
+  {
+    &quot;line&quot;: 1,
+    &quot;name&quot;: &quot;os&quot;,
+    &quot;alias&quot;: &quot;system&quot;
+  },
+  {
+    &quot;line&quot;: 2,
+    &quot;name&quot;: &quot;math.sqrt&quot;,
+    &quot;alias&quot;: &quot;root&quot;
+  }
+]</pre></details><div class="routes"><a href="https://github.com/ahmadmuntaja975-ops/My-Portofolio/tree/project/ImportScope" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article>
+<article class="entry" id="work-ComplexityScout" data-search="complexityscout complexityscout highlight branching hotspots in python functions using static syntax trees. developer tools python" data-group="Developer tools"><small>Developer tools</small><h3>ComplexityScout</h3><p>Highlight branching hotspots in Python functions using static syntax trees.</p><details><summary>Sample run</summary><h4>Input</h4><pre>{
+  &quot;source&quot;: &quot;def classify(x):\n    if x and x &gt; 3:\n        return 1\n    return 0&quot;
+}</pre><h4>Output</h4><pre>[
+  {
+    &quot;function&quot;: &quot;classify&quot;,
+    &quot;line&quot;: 1,
+    &quot;score&quot;: 3
+  }
+]</pre></details><div class="routes"><a href="https://github.com/ahmadmuntaja975-ops/My-Portofolio/tree/project/ComplexityScout" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article>
+<article class="entry" id="work-ReleaseScribe" data-search="releasescribe releasescribe turn conventional commit messages into grouped release notes with a proposed version. developer tools python" data-group="Developer tools"><small>Developer tools</small><h3>ReleaseScribe</h3><p>Turn conventional commit messages into grouped release notes with a proposed version.</p><details><summary>Sample run</summary><h4>Input</h4><pre>{
+  &quot;version&quot;: &quot;1.4.2&quot;,
+  &quot;commits&quot;: [
+    &quot;feat(ui): add tabs&quot;,
+    &quot;fix: restore export&quot;
+  ]
+}</pre><h4>Output</h4><pre>{
+  &quot;version&quot;: &quot;1.5.0&quot;,
+  &quot;notes&quot;: {
+    &quot;feat&quot;: [
+      &quot;add tabs&quot;
+    ],
+    &quot;fix&quot;: [
+      &quot;restore export&quot;
+    ]
+  }
+}</pre></details><div class="routes"><a href="https://github.com/ahmadmuntaja975-ops/My-Portofolio/tree/project/ReleaseScribe" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article>
+<article class="entry" id="work-MarkdownCompass" data-search="markdowncompass markdowncompass build nested markdown outlines and detect skipped heading levels. developer tools python" data-group="Developer tools"><small>Developer tools</small><h3>MarkdownCompass</h3><p>Build nested Markdown outlines and detect skipped heading levels.</p><details><summary>Sample run</summary><h4>Input</h4><pre>{
+  &quot;text&quot;: &quot;# Report\n### Design\n## Results&quot;
+}</pre><h4>Output</h4><pre>{
+  &quot;outline&quot;: [
+    {
+      &quot;level&quot;: 1,
+      &quot;title&quot;: &quot;Report&quot;,
+      &quot;children&quot;: [
+        {
+          &quot;level&quot;: 3,
+          &quot;title&quot;: &quot;Design&quot;,
+          &quot;children&quot;: []
+        },
+        {
+          &quot;level&quot;: 2,
+          &quot;title&quot;: &quot;Results&quot;,
+          &quot;children&quot;: []
+        }
+      ]
+    }
+  ],
+  &quot;skipped&quot;: [
+    2
+  ]
+}</pre></details><div class="routes"><a href="https://github.com/ahmadmuntaja975-ops/My-Portofolio/tree/project/MarkdownCompass" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article>
+<article class="entry" id="work-TestFlare" data-search="testflare testflare rank flaky test histories by how often outcomes change. developer tools python" data-group="Developer tools"><small>Developer tools</small><h3>TestFlare</h3><p>Rank flaky test histories by how often outcomes change.</p><details><summary>Sample run</summary><h4>Input</h4><pre>{
+  &quot;history&quot;: {
+    &quot;parser&quot;: &quot;PPFF&quot;,
+    &quot;ui&quot;: &quot;PFPF&quot;,
+    &quot;model&quot;: &quot;PPP&quot;
+  }
+}</pre><h4>Output</h4><pre>[
+  {
+    &quot;test&quot;: &quot;ui&quot;,
+    &quot;change_rate&quot;: 1.0,
+    &quot;pass_rate&quot;: 0.5,
+    &quot;fail_streak&quot;: 1
+  },
+  {
+    &quot;test&quot;: &quot;parser&quot;,
+    &quot;change_rate&quot;: 0.3333333333333333,
+    &quot;pass_rate&quot;: 0.5,
+    &quot;fail_streak&quot;: 2
+  },
+  {
+    &quot;test&quot;: &quot;model&quot;,
+    &quot;change_rate&quot;: 0.0,
+    &quot;pass_rate&quot;: 1.0,
+    &quot;fail_streak&quot;: 0
+  }
+]</pre></details><div class="routes"><a href="https://github.com/ahmadmuntaja975-ops/My-Portofolio/tree/project/TestFlare" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article>
+<article class="entry" id="work-LatencyLedger" data-search="latencyledger latencyledger summarize endpoint performance and error rates from request traces. developer tools python" data-group="Developer tools"><small>Developer tools</small><h3>LatencyLedger</h3><p>Summarize endpoint performance and error rates from request traces.</p><details><summary>Sample run</summary><h4>Input</h4><pre>{
+  &quot;rows&quot;: [
+    [
+      &quot;/api&quot;,
+      15,
+      200
+    ],
+    [
+      &quot;/api&quot;,
+      70,
+      500
+    ],
+    [
+      &quot;/home&quot;,
+      5,
+      200
+    ]
+  ]
+}</pre><h4>Output</h4><pre>{
+  &quot;/api&quot;: {
+    &quot;p50&quot;: 15,
+    &quot;p95&quot;: 70,
+    &quot;p99&quot;: 70,
+    &quot;count&quot;: 2,
+    &quot;errors&quot;: 0.5
+  },
+  &quot;/home&quot;: {
+    &quot;p50&quot;: 5,
+    &quot;p95&quot;: 5,
+    &quot;p99&quot;: 5,
+    &quot;count&quot;: 1,
+    &quot;errors&quot;: 0.0
+  }
+}</pre></details><div class="routes"><a href="https://github.com/ahmadmuntaja975-ops/My-Portofolio/tree/project/LatencyLedger" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article>
+<article class="entry" id="work-RetryCanvas" data-search="retrycanvas retrycanvas simulate exponential backoff with capped full jitter and a time budget. developer tools python" data-group="Developer tools"><small>Developer tools</small><h3>RetryCanvas</h3><p>Simulate exponential backoff with capped full jitter and a time budget.</p><details><summary>Sample run</summary><h4>Input</h4><pre>{
+  &quot;base&quot;: 1,
+  &quot;cap&quot;: 8,
+  &quot;attempts&quot;: 5,
+  &quot;budget&quot;: 40,
+  &quot;seed&quot;: 7
+}</pre><h4>Output</h4><pre>{
+  &quot;attempts&quot;: [
+    {
+      &quot;retry&quot;: 1,
+      &quot;wait&quot;: 0.32383276483316237,
+      &quot;at&quot;: 0.32383276483316237
+    },
+    {
+      &quot;retry&quot;: 2,
+      &quot;wait&quot;: 0.30169834784900385,
+      &quot;at&quot;: 0.6255311126821662
+    },
+    {
+      &quot;retry&quot;: 3,
+      &quot;wait&quot;: 2.603737892159415,
+      &quot;at&quot;: 3.2292690048415813
+    },
+    {
+      &quot;retry&quot;: 4,
+      &quot;wait&quot;: 0.5794902933403421,
+      &quot;at&quot;: 3.8087592981819234
+    },
+    {
+      &quot;retry&quot;: 5,
+      &quot;wait&quot;: 4.287056034453514,
+      &quot;at&quot;: 8.095815332635437
+    }
+  ],
+  &quot;elapsed&quot;: 8.095815332635437
+}</pre></details><div class="routes"><a href="https://github.com/ahmadmuntaja975-ops/My-Portofolio/tree/project/RetryCanvas" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article>
+<article class="entry" id="work-ConfigCascade" data-search="configcascade configcascade merge layered application settings and track overwritten values. developer tools python" data-group="Developer tools"><small>Developer tools</small><h3>ConfigCascade</h3><p>Merge layered application settings and track overwritten values.</p><details><summary>Sample run</summary><h4>Input</h4><pre>{
+  &quot;layers&quot;: [
+    {
+      &quot;server&quot;: {
+        &quot;port&quot;: 80,
+        &quot;host&quot;: &quot;local&quot;
+      }
+    },
+    {
+      &quot;server&quot;: {
+        &quot;port&quot;: 8080
+      }
+    }
+  ]
+}</pre><h4>Output</h4><pre>{
+  &quot;merged&quot;: {
+    &quot;server&quot;: {
+      &quot;port&quot;: 8080,
+      &quot;host&quot;: &quot;local&quot;
+    }
+  },
+  &quot;overrides&quot;: [
+    {
+      &quot;layer&quot;: 1,
+      &quot;path&quot;: [
+        &quot;server&quot;,
+        &quot;port&quot;
+      ],
+      &quot;previous&quot;: 80
+    }
+  ]
+}</pre></details><div class="routes"><a href="https://github.com/ahmadmuntaja975-ops/My-Portofolio/tree/project/ConfigCascade" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article>
+<article class="entry" id="work-ContractDelta" data-search="contractdelta contractdelta compare api field contracts and flag potentially breaking changes. developer tools python" data-group="Developer tools"><small>Developer tools</small><h3>ContractDelta</h3><p>Compare API field contracts and flag potentially breaking changes.</p><details><summary>Sample run</summary><h4>Input</h4><pre>{
+  &quot;old&quot;: {
+    &quot;id&quot;: [
+      &quot;int&quot;,
+      true
+    ],
+    &quot;bio&quot;: [
+      &quot;str&quot;,
+      false
+    ]
+  },
+  &quot;new&quot;: {
+    &quot;id&quot;: [
+      &quot;str&quot;,
+      true
+    ],
+    &quot;tag&quot;: [
+      &quot;str&quot;,
+      false
+    ]
+  }
+}</pre><h4>Output</h4><pre>{
+  &quot;review&quot;: [
+    [
+      &quot;bio&quot;,
+      &quot;removed&quot;
+    ],
+    [
+      &quot;id&quot;,
+      &quot;type or required flag changed&quot;
+    ]
+  ],
+  &quot;optional_additions&quot;: [
+    &quot;tag&quot;
+  ]
+}</pre></details><div class="routes"><a href="https://github.com/ahmadmuntaja975-ops/My-Portofolio/tree/project/ContractDelta" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article>
+<article class="entry" id="work-PatchMeter" data-search="patchmeter patchmeter measure additions and deletions by file in unified text diffs. developer tools python" data-group="Developer tools"><small>Developer tools</small><h3>PatchMeter</h3><p>Measure additions and deletions by file in unified text diffs.</p><details><summary>Sample run</summary><h4>Input</h4><pre>{
+  &quot;patch&quot;: &quot;--- a/a.py\n+++ b/a.py\n@@ -1 +1,2 @@\n-old\n+new\n+line&quot;
+}</pre><h4>Output</h4><pre>{
+  &quot;b/a.py&quot;: {
+    &quot;added&quot;: 2,
+    &quot;removed&quot;: 1
+  }
+}</pre></details><div class="routes"><a href="https://github.com/ahmadmuntaja975-ops/My-Portofolio/tree/project/PatchMeter" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article>
+<article class="entry" id="work-RowReduceLab" data-search="rowreducelab rowreducelab solve linear systems with exact rational row reduction and classify the solution set. math &amp; systems python" data-group="Math &amp; systems"><small>Math &amp; systems</small><h3>RowReduceLab</h3><p>Solve linear systems with exact rational row reduction and classify the solution set.</p><details><summary>Sample run</summary><h4>Input</h4><pre>{
+  &quot;matrix&quot;: [
+    [
+      2,
+      1,
+      5
+    ],
+    [
+      1,
+      -1,
+      1
+    ]
+  ]
+}</pre><h4>Output</h4><pre>{
+  &quot;status&quot;: &quot;unique&quot;,
+  &quot;pivots&quot;: [
+    0,
+    1
+  ],
+  &quot;rref&quot;: [
+    [
+      &quot;1&quot;,
+      &quot;0&quot;,
+      &quot;2&quot;
+    ],
+    [
+      &quot;0&quot;,
+      &quot;1&quot;,
+      &quot;1&quot;
+    ]
+  ],
+  &quot;solution&quot;: [
+    &quot;2&quot;,
+    &quot;1&quot;
+  ]
+}</pre></details><div class="routes"><a href="https://github.com/ahmadmuntaja975-ops/My-Portofolio/tree/project/RowReduceLab" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article>
+<article class="entry" id="work-MarkovWalk" data-search="markovwalk markovwalk project a probability distribution through a finite markov chain. math &amp; systems python" data-group="Math &amp; systems"><small>Math &amp; systems</small><h3>MarkovWalk</h3><p>Project a probability distribution through a finite Markov chain.</p><details><summary>Sample run</summary><h4>Input</h4><pre>{
+  &quot;transition&quot;: [
+    [
+      0.8,
+      0.2
+    ],
+    [
+      0.5,
+      0.5
+    ]
+  ],
+  &quot;start&quot;: [
+    1,
+    0
+  ],
+  &quot;steps&quot;: 2
+}</pre><h4>Output</h4><pre>[
+  [
+    1,
+    0
+  ],
+  [
+    0.8,
+    0.2
+  ],
+  [
+    0.7400000000000001,
+    0.26
+  ]
+]</pre></details><div class="routes"><a href="https://github.com/ahmadmuntaja975-ops/My-Portofolio/tree/project/MarkovWalk" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article>
+<article class="entry" id="work-DiceFoundry" data-search="dicefoundry dicefoundry compute exact sums and tail probabilities for mixed dice using convolution. math &amp; systems python" data-group="Math &amp; systems"><small>Math &amp; systems</small><h3>DiceFoundry</h3><p>Compute exact sums and tail probabilities for mixed dice using convolution.</p><details><summary>Sample run</summary><h4>Input</h4><pre>{
+  &quot;sides&quot;: [
+    6,
+    6
+  ],
+  &quot;threshold&quot;: 7
+}</pre><h4>Output</h4><pre>{
+  &quot;ways&quot;: {
+    &quot;2&quot;: 1,
+    &quot;3&quot;: 2,
+    &quot;4&quot;: 3,
+    &quot;5&quot;: 4,
+    &quot;6&quot;: 5,
+    &quot;7&quot;: 6,
+    &quot;8&quot;: 5,
+    &quot;9&quot;: 4,
+    &quot;10&quot;: 3,
+    &quot;11&quot;: 2,
+    &quot;12&quot;: 1
+  },
+  &quot;tail&quot;: &quot;7/12&quot;
+}</pre></details><div class="routes"><a href="https://github.com/ahmadmuntaja975-ops/My-Portofolio/tree/project/DiceFoundry" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article>
+<article class="entry" id="work-BayesStream" data-search="bayesstream bayesstream update discrete hypothesis probabilities as evidence arrives. math &amp; systems python" data-group="Math &amp; systems"><small>Math &amp; systems</small><h3>BayesStream</h3><p>Update discrete hypothesis probabilities as evidence arrives.</p><details><summary>Sample run</summary><h4>Input</h4><pre>{
+  &quot;prior&quot;: [
+    0.5,
+    0.5
+  ],
+  &quot;likelihoods&quot;: [
+    [
+      0.8,
+      0.2
+    ],
+    [
+      0.5,
+      0.5
+    ]
+  ]
+}</pre><h4>Output</h4><pre>{
+  &quot;posterior&quot;: [
+    0.8,
+    0.2
+  ],
+  &quot;history&quot;: [
+    [
+      0.5,
+      0.5
+    ],
+    [
+      0.8,
+      0.2
+    ],
+    [
+      0.8,
+      0.2
+    ]
+  ]
+}</pre></details><div class="routes"><a href="https://github.com/ahmadmuntaja975-ops/My-Portofolio/tree/project/BayesStream" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article>
+<article class="entry" id="work-BitShiftStudio" data-search="bitshiftstudio bitshiftstudio trace logical and arithmetic shifts in fixed-width two’s complement registers. math &amp; systems python" data-group="Math &amp; systems"><small>Math &amp; systems</small><h3>BitShiftStudio</h3><p>Trace logical and arithmetic shifts in fixed-width two’s complement registers.</p><details><summary>Sample run</summary><h4>Input</h4><pre>{
+  &quot;value&quot;: -8,
+  &quot;width&quot;: 8,
+  &quot;shift&quot;: 2
+}</pre><h4>Output</h4><pre>{
+  &quot;initial&quot;: {
+    &quot;binary&quot;: &quot;11111000&quot;,
+    &quot;signed&quot;: -8,
+    &quot;unsigned&quot;: 248
+  },
+  &quot;left&quot;: {
+    &quot;binary&quot;: &quot;11100000&quot;,
+    &quot;signed&quot;: -32,
+    &quot;unsigned&quot;: 224
+  },
+  &quot;logical_right&quot;: {
+    &quot;binary&quot;: &quot;00111110&quot;,
+    &quot;signed&quot;: 62,
+    &quot;unsigned&quot;: 62
+  },
+  &quot;arithmetic_right&quot;: {
+    &quot;binary&quot;: &quot;11111110&quot;,
+    &quot;signed&quot;: -2,
+    &quot;unsigned&quot;: 254
+  }
+}</pre></details><div class="routes"><a href="https://github.com/ahmadmuntaja975-ops/My-Portofolio/tree/project/BitShiftStudio" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article>
+<article class="entry" id="work-MipsFieldKit" data-search="mipsfieldkit mipsfieldkit decode mips32 instruction fields and resolve pc-relative branch destinations. math &amp; systems python" data-group="Math &amp; systems"><small>Math &amp; systems</small><h3>MipsFieldKit</h3><p>Decode MIPS32 instruction fields and resolve PC-relative branch destinations.</p><details><summary>Sample run</summary><h4>Input</h4><pre>{
+  &quot;words&quot;: [
+    &quot;11090002&quot;,
+    &quot;012a4020&quot;
+  ],
+  &quot;pc&quot;: 4096
+}</pre><h4>Output</h4><pre>[
+  {
+    &quot;pc&quot;: 4096,
+    &quot;opcode&quot;: 4,
+    &quot;rs&quot;: 8,
+    &quot;rt&quot;: 9,
+    &quot;format&quot;: &quot;I&quot;,
+    &quot;signed_imm&quot;: 2,
+    &quot;raw_imm&quot;: 2,
+    &quot;target&quot;: 4108
+  },
+  {
+    &quot;pc&quot;: 4100,
+    &quot;opcode&quot;: 0,
+    &quot;rs&quot;: 9,
+    &quot;rt&quot;: 10,
+    &quot;format&quot;: &quot;R&quot;,
+    &quot;rd&quot;: 8,
+    &quot;shamt&quot;: 0,
+    &quot;funct&quot;: 32
+  }
+]</pre></details><div class="routes"><a href="https://github.com/ahmadmuntaja975-ops/My-Portofolio/tree/project/MipsFieldKit" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article>
+<article class="entry" id="work-PageLens" data-search="pagelens pagelens translate virtual addresses with a page table and identify unmapped pages. math &amp; systems python" data-group="Math &amp; systems"><small>Math &amp; systems</small><h3>PageLens</h3><p>Translate virtual addresses with a page table and identify unmapped pages.</p><details><summary>Sample run</summary><h4>Input</h4><pre>{
+  &quot;size&quot;: 4096,
+  &quot;table&quot;: {
+    &quot;0&quot;: 4,
+    &quot;2&quot;: 1
+  },
+  &quot;addresses&quot;: [
+    12,
+    4096,
+    8200
+  ]
+}</pre><h4>Output</h4><pre>[
+  {
+    &quot;virtual&quot;: 12,
+    &quot;page&quot;: 0,
+    &quot;offset&quot;: 12,
+    &quot;fault&quot;: false,
+    &quot;physical&quot;: 16396
+  },
+  {
+    &quot;virtual&quot;: 4096,
+    &quot;page&quot;: 1,
+    &quot;offset&quot;: 0,
+    &quot;fault&quot;: true,
+    &quot;physical&quot;: null
+  },
+  {
+    &quot;virtual&quot;: 8200,
+    &quot;page&quot;: 2,
+    &quot;offset&quot;: 8,
+    &quot;fault&quot;: false,
+    &quot;physical&quot;: 4104
+  }
+]</pre></details><div class="routes"><a href="https://github.com/ahmadmuntaja975-ops/My-Portofolio/tree/project/PageLens" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article>
+<article class="entry" id="work-EndianBench" data-search="endianbench endianbench read integer fields from a hex byte stream under two byte orders. math &amp; systems python" data-group="Math &amp; systems"><small>Math &amp; systems</small><h3>EndianBench</h3><p>Read integer fields from a hex byte stream under two byte orders.</p><details><summary>Sample run</summary><h4>Input</h4><pre>{
+  &quot;hex_bytes&quot;: &quot;01 02 FF FE&quot;,
+  &quot;width&quot;: 2
+}</pre><h4>Output</h4><pre>[
+  {
+    &quot;offset&quot;: 0,
+    &quot;hex&quot;: &quot;0102&quot;,
+    &quot;little&quot;: {
+      &quot;signed&quot;: 513,
+      &quot;unsigned&quot;: 513
+    },
+    &quot;big&quot;: {
+      &quot;signed&quot;: 258,
+      &quot;unsigned&quot;: 258
+    }
+  },
+  {
+    &quot;offset&quot;: 2,
+    &quot;hex&quot;: &quot;fffe&quot;,
+    &quot;little&quot;: {
+      &quot;signed&quot;: -257,
+      &quot;unsigned&quot;: 65279
+    },
+    &quot;big&quot;: {
+      &quot;signed&quot;: -2,
+      &quot;unsigned&quot;: 65534
+    }
+  }
+]</pre></details><div class="routes"><a href="https://github.com/ahmadmuntaja975-ops/My-Portofolio/tree/project/EndianBench" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article>
+<article class="entry" id="work-LogicGrid" data-search="logicgrid logicgrid evaluate combinational gate networks and generate complete truth tables. math &amp; systems python" data-group="Math &amp; systems"><small>Math &amp; systems</small><h3>LogicGrid</h3><p>Evaluate combinational gate networks and generate complete truth tables.</p><details><summary>Sample run</summary><h4>Input</h4><pre>{
+  &quot;inputs&quot;: [
+    &quot;a&quot;,
+    &quot;b&quot;
+  ],
+  &quot;gates&quot;: [
+    [
+      &quot;sum&quot;,
+      &quot;XOR&quot;,
+      &quot;a&quot;,
+      &quot;b&quot;
+    ],
+    [
+      &quot;carry&quot;,
+      &quot;AND&quot;,
+      &quot;a&quot;,
+      &quot;b&quot;
+    ]
+  ]
+}</pre><h4>Output</h4><pre>[
+  {
+    &quot;a&quot;: 0,
+    &quot;b&quot;: 0,
+    &quot;sum&quot;: 0,
+    &quot;carry&quot;: 0
+  },
+  {
+    &quot;a&quot;: 0,
+    &quot;b&quot;: 1,
+    &quot;sum&quot;: 1,
+    &quot;carry&quot;: 0
+  },
+  {
+    &quot;a&quot;: 1,
+    &quot;b&quot;: 0,
+    &quot;sum&quot;: 1,
+    &quot;carry&quot;: 0
+  },
+  {
+    &quot;a&quot;: 1,
+    &quot;b&quot;: 1,
+    &quot;sum&quot;: 0,
+    &quot;carry&quot;: 1
+  }
+]</pre></details><div class="routes"><a href="https://github.com/ahmadmuntaja975-ops/My-Portofolio/tree/project/LogicGrid" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article>
+<article class="entry" id="work-FloatInspector" data-search="floatinspector floatinspector inspect ieee 754 binary32 fields and quantify rounding error. math &amp; systems python" data-group="Math &amp; systems"><small>Math &amp; systems</small><h3>FloatInspector</h3><p>Inspect IEEE 754 binary32 fields and quantify rounding error.</p><details><summary>Sample run</summary><h4>Input</h4><pre>{
+  &quot;values&quot;: [
+    1.0,
+    0.1,
+    -2.5,
+    0.0
+  ]
+}</pre><h4>Output</h4><pre>[
+  {
+    &quot;hex&quot;: &quot;3f800000&quot;,
+    &quot;sign&quot;: 0,
+    &quot;exponent_bits&quot;: 127,
+    &quot;fraction_bits&quot;: 0,
+    &quot;kind&quot;: &quot;normal&quot;,
+    &quot;rounded&quot;: 1.0,
+    &quot;error&quot;: 0.0
+  },
+  {
+    &quot;hex&quot;: &quot;3dcccccd&quot;,
+    &quot;sign&quot;: 0,
+    &quot;exponent_bits&quot;: 123,
+    &quot;fraction_bits&quot;: 5033165,
+    &quot;kind&quot;: &quot;normal&quot;,
+    &quot;rounded&quot;: 0.10000000149011612,
+    &quot;error&quot;: 1.4901161138336505e-09
+  },
+  {
+    &quot;hex&quot;: &quot;c0200000&quot;,
+    &quot;sign&quot;: 1,
+    &quot;exponent_bits&quot;: 128,
+    &quot;fraction_bits&quot;: 2097152,
+    &quot;kind&quot;: &quot;normal&quot;,
+    &quot;rounded&quot;: -2.5,
+    &quot;error&quot;: 0.0
+  },
+  {
+    &quot;hex&quot;: &quot;00000000&quot;,
+    &quot;sign&quot;: 0,
+    &quot;exponent_bits&quot;: 0,
+    &quot;fraction_bits&quot;: 0,
+    &quot;kind&quot;: &quot;zero&quot;,
+    &quot;rounded&quot;: 0.0,
+    &quot;error&quot;: 0.0
+  }
+]</pre></details><div class="routes"><a href="https://github.com/ahmadmuntaja975-ops/My-Portofolio/tree/project/FloatInspector" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></article>
+</div><button id="more-items" type="button" hidden>Show more</button></section>
 
     <section class="section-shell section-block" id="services">
       <div class="section-heading">
