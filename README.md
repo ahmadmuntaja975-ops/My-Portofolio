@@ -2,7 +2,7 @@
 
 [Open portfolio](https://ahmadmuntaja975-ops.github.io/My-Portofolio/) · [GitHub profile](https://github.com/ahmadmuntaja975-ops)
 
-A searchable collection of AI, web and programming work. Open index.html to browse locally. Python tools include reproducible example inputs, outputs and a reference test. The final 40 tools have their own project branches in this repository.
+A searchable collection of AI, web and programming work. Open index.html to browse locally. Python tools include reproducible example inputs, outputs and a reference test. Source links point to individual repositories where available and dedicated project branches for the remaining tools.
 
 ## Web & AI
 
@@ -34,16 +34,16 @@ A searchable collection of AI, web and programming work. Open index.html to brow
 
 ## Machine learning
 
-- [CalibrationAtlas](https://github.com/ahmadmuntaja975-ops/My-Portofolio/tree/project/CalibrationAtlas) — Measure classifier calibration by confidence bin.
-- [DriftGauge](https://github.com/ahmadmuntaja975-ops/My-Portofolio/tree/project/DriftGauge) — Detect categorical dataset drift with Jensen-Shannon divergence.
-- [LabelMatrix](https://github.com/ahmadmuntaja975-ops/My-Portofolio/tree/project/LabelMatrix) — Evaluate multi-class predictions with per-class F1 scores.
-- [SplitGuard](https://github.com/ahmadmuntaja975-ops/My-Portofolio/tree/project/SplitGuard) — Find group leakage across training and test partitions.
-- [ThresholdCraft](https://github.com/ahmadmuntaja975-ops/My-Portofolio/tree/project/ThresholdCraft) — Select a binary classification threshold using asymmetric error costs.
-- [VectorBlend](https://github.com/ahmadmuntaja975-ops/My-Portofolio/tree/project/VectorBlend) — Fuse ranked search results with reciprocal rank fusion.
-- [PromptBudget](https://github.com/ahmadmuntaja975-ops/My-Portofolio/tree/project/PromptBudget) — Plan context packing for a language model with a reserved generation allowance.
-- [BeamNotebook](https://github.com/ahmadmuntaja975-ops/My-Portofolio/tree/project/BeamNotebook) — Trace beam search through a token transition graph.
-- [StrataFold](https://github.com/ahmadmuntaja975-ops/My-Portofolio/tree/project/StrataFold) — Generate reproducible stratified cross-validation indices.
-- [PerceptronPad](https://github.com/ahmadmuntaja975-ops/My-Portofolio/tree/project/PerceptronPad) — Train a linear perceptron and inspect convergence by epoch.
+- [CalibrationAtlas](https://github.com/ahmadmuntaja975-ops/CalibrationAtlas) — Measure classifier calibration by confidence bin.
+- [DriftGauge](https://github.com/ahmadmuntaja975-ops/DriftGauge) — Detect categorical dataset drift with Jensen-Shannon divergence.
+- [LabelMatrix](https://github.com/ahmadmuntaja975-ops/LabelMatrix) — Evaluate multi-class predictions with per-class F1 scores.
+- [SplitGuard](https://github.com/ahmadmuntaja975-ops/SplitGuard) — Find group leakage across training and test partitions.
+- [ThresholdCraft](https://github.com/ahmadmuntaja975-ops/ThresholdCraft) — Select a binary classification threshold using asymmetric error costs.
+- [VectorBlend](https://github.com/ahmadmuntaja975-ops/VectorBlend) — Fuse ranked search results with reciprocal rank fusion.
+- [PromptBudget](https://github.com/ahmadmuntaja975-ops/PromptBudget) — Plan context packing for a language model with a reserved generation allowance.
+- [BeamNotebook](https://github.com/ahmadmuntaja975-ops/BeamNotebook) — Trace beam search through a token transition graph.
+- [StrataFold](https://github.com/ahmadmuntaja975-ops/StrataFold) — Generate reproducible stratified cross-validation indices.
+- [PerceptronPad](https://github.com/ahmadmuntaja975-ops/PerceptronPad) — Train a linear perceptron and inspect convergence by epoch.
 
 ## Data analysis
 
