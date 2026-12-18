@@ -1,8 +1,38 @@
 # Ahmad Muntaja Zubair
 
-[Open portfolio](https://ahmadmuntaja975-ops.github.io/My-Portofolio/) · [GitHub profile](https://github.com/ahmadmuntaja975-ops)
+**BS Artificial Intelligence · UMT Lahore**  
+[Portfolio](https://ahmadmuntaja975-ops.github.io/My-Portofolio/) · [LinkedIn](https://www.linkedin.com/in/ahmad-muntaja-zubair-ba9175390) · [GitHub](https://github.com/ahmadmuntaja975-ops)
 
-A searchable collection of AI, web and programming work. Open index.html to browse locally. Python tools include reproducible example inputs, outputs and a reference test. Source links point to individual repositories where available and dedicated project branches for the remaining tools.
+I build tools that let people check an AI system’s answers. My work connects document search, model evaluation and browser interfaces, mostly in Python and JavaScript.
+
+## What changes when you split a document differently?
+
+In [DocuMind AI](https://github.com/ahmadmuntaja975-ops/DocuMind-Ai), I compared two ways of splitting 112 pages of NIST guidance. I ran the same 50 questions against both indexes, including 10 questions the documents couldn’t answer.
+
+| Method | Retrieval F1 | Citation precision | Mean response time |
+| :--- | ---: | ---: | ---: |
+| Fixed word windows | 42.83% | 41.67% | **31.51 s** |
+| Recursive character splitting | **44.33%** | **53.12%** | 48.99 s |
+
+Recursive splitting improved citation precision by **11.45 percentage points**. Answers took **17.48 seconds longer** on average. The configurations also differed in chunk size and overlap, so the comparison reflects all three choices.
+
+[Try document search](https://ahmadmuntaja975-ops.github.io/DocuMind-Ai/) · [Inspect the evaluation](https://ahmadmuntaja975-ops.github.io/DocuMind-Ai/evaluation.html)
+
+## Selected projects
+
+| Project | What to try |
+| :--- | :--- |
+| [RAG Insight](https://github.com/ahmadmuntaja975-ops/RAG-Insight) | [Compare reports](https://ahmadmuntaja975-ops.github.io/RAG-Insight/) to see when a system finds the right passage but cites the wrong page. |
+| [TokenLab V2](https://github.com/ahmadmuntaja975-ops/TokenLab-V2) | [Explore the dashboard](https://ahmadmuntaja975-ops.github.io/TokenLab-V2/) or run a local experiment to measure how caching and routing affect token use. |
+| [DeepTrace AI](https://github.com/ahmadmuntaja975-ops/DeepTrace-AI-v2) | [Inspect a frame](https://ahmadmuntaja975-ops.github.io/DeepTrace-AI-v2/) with landmark and texture overlays. The scores are experimental. |
+| [Atlas 50](https://github.com/ahmadmuntaja975-ops/Atlas-50) | [Run an algorithm](https://ahmadmuntaja975-ops.github.io/Atlas-50/), change the input and compare the plots. |
+| [SectionWeaver](https://github.com/ahmadmuntaja975-ops/SectionWeaver) | Find clash-free university timetables and rank them by time between classes. |
+
+## Project directory
+
+[Web & AI](#web--ai) · [Student tools](#student-tools) · [Machine learning](#machine-learning) · [Data analysis](#data-analysis) · [Developer tools](#developer-tools) · [Math & systems](#math--systems)
+
+Open [index.html](./index.html) locally to browse the collection. The Python tools include example inputs, outputs and a reference test. Each source link opens a repository or a dedicated project branch.
 
 ## Web & AI
 
