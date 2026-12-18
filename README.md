@@ -47,16 +47,16 @@ A searchable collection of AI, web and programming work. Open index.html to brow
 
 ## Data analysis
 
-- [SchemaPulse](https://github.com/ahmadmuntaja975-ops/My-Portofolio/tree/project/SchemaPulse) — Infer a tabular schema and flag mixed types or missing fields.
-- [JsonTrail](https://github.com/ahmadmuntaja975-ops/My-Portofolio/tree/project/JsonTrail) — Produce a recursive change log between two JSON documents.
-- [PivotMint](https://github.com/ahmadmuntaja975-ops/My-Portofolio/tree/project/PivotMint) — Aggregate records into a two-dimensional pivot table with row totals.
-- [GapMender](https://github.com/ahmadmuntaja975-ops/My-Portofolio/tree/project/GapMender) — Interpolate missing time series readings while retaining an imputation log.
-- [CohortGrid](https://github.com/ahmadmuntaja975-ops/My-Portofolio/tree/project/CohortGrid) — Compute user retention relative to each user’s first active period.
-- [FunnelTrace](https://github.com/ahmadmuntaja975-ops/My-Portofolio/tree/project/FunnelTrace) — Measure ordered event conversion and identify the largest drop-off.
-- [StreamReservoir](https://github.com/ahmadmuntaja975-ops/My-Portofolio/tree/project/StreamReservoir) — Sample a fixed number of records without replacement from an iterator.
-- [RankBridge](https://github.com/ahmadmuntaja975-ops/My-Portofolio/tree/project/RankBridge) — Calculate Spearman correlation with average ranks for ties.
-- [BalanceBench](https://github.com/ahmadmuntaja975-ops/My-Portofolio/tree/project/BalanceBench) — Rebalance labeled records through reproducible minority oversampling.
-- [EventStitch](https://github.com/ahmadmuntaja975-ops/My-Portofolio/tree/project/EventStitch) — Reconstruct user sessions from timestamped events with an inactivity cutoff.
+- [SchemaPulse](https://github.com/ahmadmuntaja975-ops/SchemaPulse) — Infer a tabular schema and flag mixed types or missing fields.
+- [JsonTrail](https://github.com/ahmadmuntaja975-ops/JsonTrail) — Produce a recursive change log between two JSON documents.
+- [PivotMint](https://github.com/ahmadmuntaja975-ops/PivotMint) — Aggregate records into a two-dimensional pivot table with row totals.
+- [GapMender](https://github.com/ahmadmuntaja975-ops/GapMender) — Interpolate missing time series readings while retaining an imputation log.
+- [CohortGrid](https://github.com/ahmadmuntaja975-ops/CohortGrid) — Compute user retention relative to each user’s first active period.
+- [FunnelTrace](https://github.com/ahmadmuntaja975-ops/FunnelTrace) — Measure ordered event conversion and identify the largest drop-off.
+- [StreamReservoir](https://github.com/ahmadmuntaja975-ops/StreamReservoir) — Sample a fixed number of records without replacement from an iterator.
+- [RankBridge](https://github.com/ahmadmuntaja975-ops/RankBridge) — Calculate Spearman correlation with average ranks for ties.
+- [BalanceBench](https://github.com/ahmadmuntaja975-ops/BalanceBench) — Rebalance labeled records through reproducible minority oversampling.
+- [EventStitch](https://github.com/ahmadmuntaja975-ops/EventStitch) — Reconstruct user sessions from timestamped events with an inactivity cutoff.
 
 ## Developer tools
 
